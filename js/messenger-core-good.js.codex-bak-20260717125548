@@ -1,0 +1,474 @@
+﻿document.addEventListener('DOMContentLoaded', () => {
+    // UI Elements
+    const sessionListEl = document.getElementById('chat-session-list');
+    const newChatBtn = document.getElementById('new-chat-btn');
+    const messagesEl = document.getElementById('messenger-messages');
+    const inputEl = document.getElementById('messenger-input');
+    const sendBtn = document.getElementById('messenger-send-btn');
+    const modelSelect = document.getElementById('ai-model-select');
+    const typingIndicator = document.getElementById('messenger-typing');
+    
+    // File Attachments
+    const fileUpload = document.getElementById('chat-file-upload');
+    const attachBtn = document.getElementById('chat-attach-btn');
+    const attachmentPreview = document.getElementById('attachment-preview-area');
+    const attachmentFilename = document.getElementById('attachment-filename');
+    const removeAttachmentBtn = document.getElementById('remove-attachment-btn');
+
+    // Settings
+    const settingsBtn = document.getElementById('chat-settings-btn');
+    const settingsModal = document.getElementById('messenger-settings-modal');
+    const closeSettingsBtn = document.getElementById('ms-close-btn');
+    const saveSettingsBtn = document.getElementById('ms-save-btn');
+    const groqKeyInput = document.getElementById('ms-groq-key');
+    
+    // Mobile Sidebar
+    const sidebar = document.getElementById('chat-sidebar');
+    const sidebarToggle = document.getElementById('mobile-sidebar-toggle');
+    const sidebarClose = document.getElementById('mobile-sidebar-close');
+
+    // State
+    let sessions = JSON.parse(localStorage.getItem('messenger_sessions')) || [];
+    let activeSessionId = localStorage.getItem('messenger_active_session') || null;
+    let groqKey = localStorage.getItem('groq_api_key') || '';
+    let deepseekKey = localStorage.getItem('deepseek_api_key') || '';
+    let geminiKey = localStorage.getItem('gemini_api_key') || '';
+    
+    let currentAttachment = null; // { type: 'image'|'text', data: '...', mime: '...', filename: '...' }
+
+    const systemPrompt = window.SQL_WIKI_SYSTEM_PROMPT || "Báº¡n lÃ  trá»£ lÃ½ AI.";
+
+    // Initialize
+    if (sessions.length === 0) {
+        createNewSession();
+    } else {
+        if (!activeSessionId || !sessions.find(s => s.id === activeSessionId)) {
+            activeSessionId = sessions[0].id;
+        }
+        renderSessionList();
+        loadSession(activeSessionId);
+    }
+    
+    // Tá»± Ä‘á»™ng táº£i danh sÃ¡ch Model cÃ²n hoáº¡t Ä‘á»™ng tá»« mÃ¡y chá»§ Groq
+    async function fetchGroqModels() {
+        if (!groqKey) return;
+        try {
+            const res = await fetch('https://api.groq.com/openai/v1/models', {
+                headers: { 'Authorization': `Bearer ${groqKey}` }
+            });
+            const data = await res.json();
+            if (data.data) {
+                // Sáº¯p xáº¿p Æ°u tiÃªn: Llama 3.3 -> DeepSeek -> Gemma -> Llama 3.1
+                const priority = (id) => {
+                    if (id.includes('llama-3.3-70b')) return 1;
+                    if (id.includes('deepseek')) return 2;
+                    if (id.includes('gemma')) return 3;
+                    if (id.includes('llama-3.1-8b')) return 4;
+                    if (id.includes('vision')) return 5;
+                    return 99;
+                };
+
+                const models = data.data
+                    .filter(m => !m.id.includes('whisper'))
+                    .sort((a, b) => {
+                        const pA = priority(a.id);
+                        const pB = priority(b.id);
+                        if (pA !== pB) return pA - pB;
+                        return a.id.localeCompare(b.id);
+                    });
+
+                let html = '<optgroup label="Groq Models (Cáº­p nháº­t trá»±c tiáº¿p)">';
+                models.forEach(m => {
+                    let displayName = m.id;
+                    if (m.id.includes('llama-3.3-70b')) displayName += " - [TOP 1] ThÃ´ng minh & ToÃ n nÄƒng nháº¥t";
+                    else if (m.id.includes('deepseek')) displayName += " - [TOP 2] TÆ° duy logic, Code & SQL cá»±c Ä‘á»‰nh";
+                    else if (m.id.includes('gemma')) displayName += " - [TOP 3] Pháº£n há»“i siÃªu nhanh (DÃ nh cho tÃ¡c vá»¥ nháº¹)";
+                    else if (m.id.includes('vision')) displayName += " - [áº¢NH] DÃ nh riÃªng Ä‘á»ƒ PhÃ¢n tÃ­ch HÃ¬nh áº¢nh";
+                    else displayName += " - DÃ nh cho tÃ¡c vá»¥ cÆ¡ báº£n";
+                    
+                    html += `<option value="groq:${m.id}">${displayName}</option>`;
+                });
+                html += '</optgroup>';
+                
+                // Giá»¯ láº¡i model cÅ© náº¿u cÃ²n sá»‘ng
+                const prevValue = modelSelect.value.split(':')[1];
+                modelSelect.innerHTML = html + '\n<optgroup label="Google Gemini (SiÃªu thÃ´ng minh - 2M tokens)">\n<option value="gemini:gemini-3.5-flash">Gemini 3.5 Flash (Tá»‘c Ä‘á»™ siÃªu cao)</option>\n</optgroup>';
+                const exists = models.find(m => m.id === prevValue);
+                if (exists) modelSelect.value = `groq:${prevValue}`;
+                else if (models.length > 0) modelSelect.value = `groq:${models[0].id}`;
+            }
+        } catch (error) {
+            console.error('KhÃ´ng thá»ƒ láº¥y danh sÃ¡ch model:', error);
+        }
+    }
+
+    if (groqKey) {
+        fetchGroqModels();
+    }
+    
+
+
+    // --- Core Logic: Sessions ---
+    function saveSessions() {
+        localStorage.setItem('messenger_sessions', JSON.stringify(sessions));
+        localStorage.setItem('messenger_active_session', activeSessionId);
+    }
+
+    function createNewSession() {
+        const newId = 'session_' + Date.now();
+        sessions.unshift({
+            id: newId,
+            title: 'Äoáº¡n chat má»›i',
+            model: modelSelect.value,
+            messages: []
+        });
+        activeSessionId = newId;
+        saveSessions();
+        renderSessionList();
+        loadSession(newId);
+    }
+
+    function renderSessionList() {
+        sessionListEl.innerHTML = '';
+        sessions.forEach(session => {
+            const li = document.createElement('li');
+            li.className = `chat-session-item ${session.id === activeSessionId ? 'active' : ''}`;
+            li.innerHTML = `
+                <div class="chat-session-item-title">${session.title}</div>
+                <button class="delete-btn" title="XoÃ¡">&times;</button>
+            `;
+            li.onclick = (e) => {
+                if(e.target.classList.contains('delete-btn')) {
+                    deleteSession(session.id);
+                } else {
+                    activeSessionId = session.id;
+                    saveSessions();
+                    renderSessionList();
+                    loadSession(session.id);
+                    if(window.innerWidth <= 768) sidebar.classList.remove('active');
+                }
+            };
+            sessionListEl.appendChild(li);
+        });
+    }
+
+    function deleteSession(id) {
+        sessions = sessions.filter(s => s.id !== id);
+        if (sessions.length === 0) {
+            createNewSession();
+        } else {
+            if (activeSessionId === id) {
+                activeSessionId = sessions[0].id;
+            }
+            saveSessions();
+            renderSessionList();
+            loadSession(activeSessionId);
+        }
+    }
+
+    function loadSession(id) {
+        const session = sessions.find(s => s.id === id);
+        if(!session) return;
+        
+        // Cáº­p nháº­t Select Model UI
+        if(session.model) {
+            modelSelect.value = session.model;
+        }
+
+        messagesEl.innerHTML = '';
+        if (session.messages.length === 0) {
+            messagesEl.innerHTML = `<div class="chat-msg ai" id="chat-welcome-msg">Xin chÃ o! Chá»n má»™t Model á»Ÿ trÃªn vÃ  báº¯t Ä‘áº§u trÃ² chuyá»‡n nhÃ©.</div>`;
+        } else {
+            session.messages.forEach(msg => {
+                renderMessageUI(msg.role, msg.content, msg.attachment);
+            });
+        }
+        messagesEl.scrollTop = messagesEl.scrollHeight;
+    }
+
+    // --- UI Rendering ---
+    function renderMessageUI(role, text, attachment = null) {
+        if(role === 'system') return; // KhÃ´ng hiá»ƒn thá»‹ prompt há»‡ thá»‘ng
+        const msgDiv = document.createElement('div');
+        msgDiv.className = `chat-msg ${role === 'user' ? 'user' : 'ai'}`;
+        
+        let html = '';
+        if (attachment) {
+            if (attachment.type === 'image') {
+                html += `<img src="data:${attachment.mime};base64,${attachment.data}" class="msg-attachment"><br>`;
+            } else if (attachment.type === 'text') {
+                html += `<div class="msg-file-icon">ðŸ“„ ${attachment.filename}</div><br>`;
+            }
+        }
+        
+        // Markdown parser
+        let codeBlocks = [];
+        let formattedText = text.replace(/```([a-zA-Z0-9_-]+)?\n([\s\S]*?)```/gi, (match, lang, code) => {
+            const language = lang || 'text';
+            const escapedCode = code.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+            codeBlocks.push(`
+            <div class="code-box">
+                <div class="code-box-header">
+                    <span class="code-lang">${language.toUpperCase()}</span>
+                    <button class="copy-code-btn" onclick="copyToClipboard(this)">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        Copy
+                    </button>
+                </div>
+                <div class="code-box-body">
+                    <pre><code class="language-${language}">${escapedCode}</code></pre>
+                </div>
+            </div>`);
+            return `___CODEBLOCK_${codeBlocks.length - 1}___`;
+        });
+        
+        let inlineCodeBlocks = [];
+        formattedText = formattedText.replace(/`([^`]+)`/g, (match, code) => {
+            const escapedCode = code.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+            inlineCodeBlocks.push(`<code class="inline-code">${escapedCode}</code>`);
+            return `___INLINECODE_${inlineCodeBlocks.length - 1}___`;
+        });
+        
+        formattedText = formattedText.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+        formattedText = formattedText.replace(/\*(.*?)\*/g, '<em>$1</em>');
+        
+        // Chá»‰ báº» dÃ²ng cho text thÆ°á»ng
+        formattedText = formattedText.replace(/\n/g, '<br>');
+        
+        // Phá»¥c há»“i láº¡i code blocks
+        codeBlocks.forEach((block, index) => {
+            formattedText = formattedText.replace(`___CODEBLOCK_${index}___`, block);
+        });
+        inlineCodeBlocks.forEach((block, index) => {
+            formattedText = formattedText.replace(`___INLINECODE_${index}___`, block);
+        });
+        
+        html += formattedText;
+        msgDiv.innerHTML = html;
+        messagesEl.appendChild(msgDiv);
+        messagesEl.scrollTop = messagesEl.scrollHeight;
+        
+        if (window.Prism) Prism.highlightAllUnder(msgDiv);
+    }
+
+    // --- Attachments ---
+    attachBtn.onclick = () => fileUpload.click();
+    fileUpload.onchange = (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        
+        if (file.size > 2 * 1024 * 1024) {
+            alert("Vui lÃ²ng chá»n file dÆ°á»›i 2MB");
+            return;
+        }
+
+        const reader = new FileReader();
+        if (file.type.startsWith('image/')) {
+            reader.onload = (ev) => {
+                const base64 = ev.target.result.split(',')[1];
+                currentAttachment = { type: 'image', data: base64, mime: file.type, filename: file.name };
+                showAttachmentPreview();
+            };
+            reader.readAsDataURL(file);
+        } else {
+            // Text file
+            reader.onload = (ev) => {
+                currentAttachment = { type: 'text', data: ev.target.result, mime: file.type || 'text/plain', filename: file.name };
+                showAttachmentPreview();
+            };
+            reader.readAsText(file);
+        }
+    };
+    
+    function showAttachmentPreview() {
+        if(!currentAttachment) {
+            attachmentPreview.style.display = 'none';
+            return;
+        }
+        attachmentFilename.textContent = `ðŸ“Ž ÄÃ­nh kÃ¨m: ${currentAttachment.filename}`;
+        attachmentPreview.style.display = 'flex';
+    }
+    
+    removeAttachmentBtn.onclick = () => {
+        currentAttachment = null;
+        fileUpload.value = '';
+        showAttachmentPreview();
+    };
+
+    // --- Sending Messages & API Integration ---
+    async function sendMessage() {
+        const text = inputEl.value.trim();
+        if (!text && !currentAttachment) return;
+
+        const session = sessions.find(s => s.id === activeSessionId);
+        
+        const providerData = modelSelect.value.split(':');
+        const provider = providerData[0]; // 'groq' or 'gemini'
+        const modelName = providerData[1];
+        
+        // Kiá»ƒm tra Key
+        if (provider === 'gemini' && !geminiKey) {
+            alert('Vui lÃ²ng cÃ i Ä‘áº·t Gemini API Key Ä‘á»ƒ dÃ¹ng mÃ´ hÃ¬nh nÃ y!');
+            settingsModal.style.display = 'flex';
+            return;
+        }
+        if (provider === 'deepseek' && !deepseekKey) {
+            alert('Vui lÃ²ng cÃ i Ä‘áº·t DeepSeek API Key Ä‘á»ƒ dÃ¹ng mÃ´ hÃ¬nh nÃ y!');
+            settingsModal.style.display = 'flex';
+            return;
+        }
+        if (provider === 'groq' && !groqKey) {
+            alert('Vui lÃ²ng cÃ i Ä‘áº·t Groq API Key Ä‘á»ƒ dÃ¹ng mÃ´ hÃ¬nh nÃ y!');
+            settingsModal.style.display = 'flex';
+            return;
+        }
+
+        // Cáº­p nháº­t UI
+        const welcomeMsg = document.getElementById('chat-welcome-msg');
+        if(welcomeMsg) welcomeMsg.remove();
+        
+        const attachCopy = currentAttachment ? {...currentAttachment} : null;
+        renderMessageUI('user', text, attachCopy);
+        
+        // Update Title if it's the first message
+        if (session.messages.length === 0 && text) {
+            session.title = text.substring(0, 20) + (text.length > 20 ? '...' : '');
+            renderSessionList();
+        }
+        
+        // Save user message to session
+        session.messages.push({ role: 'user', content: text, attachment: attachCopy });
+        session.model = modelSelect.value;
+        saveSessions();
+        
+        inputEl.value = '';
+        currentAttachment = null;
+        fileUpload.value = '';
+        showAttachmentPreview();
+        
+        inputEl.disabled = true;
+        sendBtn.disabled = true;
+        typingIndicator.style.display = 'flex';
+        messagesEl.scrollTop = messagesEl.scrollHeight;
+
+        try {
+            let aiResponse;
+            if (provider === 'gemini') {
+                aiResponse = await callGeminiAPI(modelName, session.messages, attachCopy);
+            } else if (provider === 'deepseek') {
+                aiResponse = await callDeepSeekAPI(modelName, session.messages, attachCopy);
+            } else {
+                aiResponse = await callGroqAPI(modelName, session.messages, attachCopy);
+            }
+            
+            renderMessageUI('assistant', aiResponse);
+            session.messages.push({ role: 'assistant', content: aiResponse });
+            saveSessions();
+            
+        } catch (error) {
+            console.error(error);
+            renderMessageUI('assistant', `âš ï¸ Lá»—i: ${error.message}`);
+            session.messages.pop(); // Revert user message on fail
+        } finally {
+            inputEl.disabled = false;
+            sendBtn.disabled = false;
+            typingIndicator.style.display = 'none';
+            inputEl.focus();
+        }
+    }
+
+    // --- API Handlers ---
+    async function callGroqAPI(model, messages, attachment) {
+        // Chuáº©n bá»‹ payload chuáº©n OpenAI
+        // Gom System Prompt + Profile Notes
+        const profileNotes = localStorage.getItem('ai_profile_notes') || '';
+        let fullSystemPrompt = systemPrompt;
+        if (profileNotes.trim()) {
+            fullSystemPrompt += '\n\n--- GHI CHU TU NGUOI DUNG (AI PROFILE) ---\n' + profileNotes + '\n--- HET GHI CHU ---';
+        }
+        let groqMessages = [{ role: 'system', content: fullSystemPrompt }];
+        
+        messages.forEach(msg => {
+            let content = msg.content;
+            // Xá»­ lÃ½ Ä‘Ã­nh kÃ¨m hÃ¬nh áº£nh / file text
+            if (msg.attachment) {
+                if (msg.attachment.type === 'image') {
+                    content = [
+                        { type: "text", text: msg.content || "HÃ£y phÃ¢n tÃ­ch hÃ¬nh áº£nh nÃ y" },
+                        { type: "image_url", image_url: { url: `data:${msg.attachment.mime};base64,${msg.attachment.data}` } }
+                    ];
+                } else if (msg.attachment.type === 'text') {
+                    content = `${msg.content}\n\n--- Dá»¯ liá»‡u File Ä‘Ã­nh kÃ¨m (${msg.attachment.filename}) ---\n${msg.attachment.data}\n--- Háº¿t File ---`;
+                }
+            }
+            groqMessages.push({ role: msg.role === 'assistant' ? 'assistant' : 'user', content: content });
+        });
+
+        const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${groqKey}` },
+            body: JSON.stringify({ model: model, messages: groqMessages })
+        });
+        
+        const data = await res.json();
+        if(!res.ok) throw new Error(data.error?.message || 'Lá»—i káº¿t ná»‘i Groq');
+        return data.choices[0].message.content;
+    }
+
+    // --- DeepSeek API ---
+    async function callDeepSeekAPI(model, messages, attachment) {
+        const profileNotes = localStorage.getItem('ai_profile_notes') || '';
+        let fullSystemPrompt = systemPrompt;
+        if (profileNotes.trim()) {
+            fullSystemPrompt += '\n\n--- GHI CHU TU NGUOI DUNG (AI PROFILE) ---\n' + profileNotes + '\n--- HET GHI CHU ---';
+        }
+        let dsMessages = [{ role: 'system', content: fullSystemPrompt }];
+        
+        messages.forEach(msg => {
+            let content = msg.content;
+            if (msg.attachment && msg.attachment.type === 'text') {
+                content = msg.content + '\n\n--- Dá»¯ liá»‡u File Ä‘Ã­nh kÃ¨m (' + msg.attachment.filename + ') ---\n' + msg.attachment.data + '\n--- Háº¿t File ---';
+            }
+            dsMessages.push({ role: msg.role === 'assistant' ? 'assistant' : 'user', content: content });
+        });
+
+        const res = await fetch('https://api.deepseek.com/chat/completions', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + deepseekKey },
+            body: JSON.stringify({ model: model, messages: dsMessages })
+        });
+        
+        const data = await res.json();
+        if(!res.ok) throw new Error(data.error?.message || 'Lá»—i káº¿t ná»‘i DeepSeek');
+        return data.choices[0].message.content;
+    }
+
+    // --- Gemini API ---
+    async function callGeminiAPI(model, messages, attachment) {
+        const profileNotes = localStorage.getItem('ai_profile_notes') || '';
+        let fullSystemPrompt = systemPrompt;
+        if (profileNotes.trim()) {
+            fullSystemPrompt += '\n\n--- GHI CHU TU NGUOI DUNG (AI PROFILE) ---\n' + profileNotes + '\n--- HET GHI CHU ---';
+        }
+        
+        let geminiContents = [];
+        messages.forEach(msg => {
+            let role = msg.role === 'assistant' ? 'model' : 'user';
+            let parts = [];
+            
+            if (msg.attachment) {
+                if (msg.attachment.type === 'image') {
+                    parts.push({
+                        inlineData: {
+                            data: msg.attachment.data,
+                            mimeType: msg.attachment.mime
+                        }
+                    });
+                } else if (msg.attachment.type === 'text') {
+                    parts.push({ text: '\n\n--- Dá»¯ liá»‡u File Ä‘Ã­nh kÃ¨m (' + msg.attachment.filename + ') ---\n' + msg.attachment.data + '\n--- Háº¿t File ---' });
+                }
+            }
+            parts.push({ text: msg.content });
+            
+            geminiContents.push({ role: role, parts: parts });
+        });

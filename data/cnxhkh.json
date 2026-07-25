@@ -1,0 +1,2576 @@
+[
+    {
+        "id": 1,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Chủ nghĩa xã hội khoa học (CNXHKH) ra đời là một quá trình tất yếu của:",
+        "options": [
+            "Sự phát triển kinh tế tư bản chủ nghĩa.",
+            "Lịch sử tư tưởng XHCN.",
+            "Sự ra đời của giai cấp vô sản.",
+            "Phong trào đấu tranh của giai cấp tư sản."
+        ],
+        "answer": "Lịch sử tư tưởng XHCN."
+    },
+    {
+        "id": 2,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Chủ nghĩa xã hội trước Mác được gọi là:",
+        "options": [
+            "Chủ nghĩa xã hội hiện thực.",
+            "Chủ nghĩa xã hội dân chủ.",
+            "Chủ nghĩa xã hội không tưởng.",
+            "Chủ nghĩa xã hội sơ khai."
+        ],
+        "answer": "Chủ nghĩa xã hội không tưởng."
+    },
+    {
+        "id": 3,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Những đại biểu xuất sắc của Chủ nghĩa xã hội không tưởng - phê phán Pháp và Anh đầu thế kỷ XIX là:",
+        "options": [
+            "C. Mác, Ph. Ănghen, V.I. Lênin.",
+            "Xanh Ximông (1760-1825), S. Phuriê (1772-1837), R. Oen (1771-1858).",
+            "Hêghen, Phoiơbắc, A. Xmít.",
+            "Grắccơ Babớp, Tômađô Cămpanenla, Tômát Morơ."
+        ],
+        "answer": "Xanh Ximông (1760-1825), S. Phuriê (1772-1837), R. Oen (1771-1858)."
+    },
+    {
+        "id": 4,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Chủ nghĩa xã hội khoa học theo nghĩa rộng là:",
+        "options": [
+            "Chủ nghĩa Mác-Lênin.",
+            "Triết học Mác-Lênin.",
+            "Kinh tế chính trị Mác-Lênin.",
+            "Học thuyết về sứ mệnh lịch sử của giai cấp công nhân."
+        ],
+        "answer": "Chủ nghĩa Mác-Lênin."
+    },
+    {
+        "id": 5,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Chủ nghĩa xã hội khoa học theo nghĩa hẹp là:",
+        "options": [
+            "Hệ tư tưởng của giai cấp công nhân.",
+            "Nền tảng tư tưởng của Đảng Cộng sản.",
+            "Lý luận về cách mạng xã hội chủ nghĩa.",
+            "Bộ phận cấu thành Chủ nghĩa Mác-Lênin."
+        ],
+        "answer": "Bộ phận cấu thành Chủ nghĩa Mác-Lênin."
+    },
+    {
+        "id": 6,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Chủ nghĩa Mác-Lênin là học thuyết khoa học về:",
+        "options": [
+            "Sự phát triển của các hình thái kinh tế - xã hội.",
+            "Việc giải phóng nhân dân và công nhân khỏi mọi áp bức bóc lột bất công.",
+            "Phương thức sản xuất tư bản chủ nghĩa.",
+            "Đấu tranh giai cấp trong lịch sử nhân loại."
+        ],
+        "answer": "Việc giải phóng nhân dân và công nhân khỏi mọi áp bức bóc lột bất công."
+    },
+    {
+        "id": 7,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Chủ nghĩa Mác-Lênin được cấu thành từ 3 bộ phận cơ bản theo cấu trúc logic nào?",
+        "options": [
+            "Triết học Mác-Lênin, Chủ nghĩa xã hội khoa học, Lịch sử Đảng.",
+            "Kinh tế chính trị Mác-Lênin, Chủ nghĩa xã hội khoa học, Kinh tế học vi mô.",
+            "Triết học Mác-Lênin, Kinh tế chính trị Mác-Lênin, Chủ nghĩa xã hội khoa học.",
+            "Triết học Mác-Lênin, Kinh tế học cổ điển, Chủ nghĩa xã hội không tưởng."
+        ],
+        "answer": "Triết học Mác-Lênin, Kinh tế chính trị Mác-Lênin, Chủ nghĩa xã hội khoa học."
+    },
+    {
+        "id": 8,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Điều kiện khách quan dẫn đến sự ra đời Chủ nghĩa xã hội khoa học là:",
+        "options": [
+            "Điều kiện kinh tế - xã hội.",
+            "Vai trò của C. Mác và Ph. Ănghen.",
+            "Sự ra đời của Đảng Cộng sản.",
+            "Sự phát triển của khoa học tự nhiên."
+        ],
+        "answer": "Điều kiện kinh tế - xã hội."
+    },
+    {
+        "id": 9,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Tiền đề khách quan dẫn đến sự phát triển của Chủ nghĩa xã hội khoa học là:",
+        "options": [
+            "Sự phát triển của phong trào công nhân quốc tế.",
+            "Tiền đề khoa học tự nhiên, tư tưởng và lí luận.",
+            "Hoàn cảnh lịch sử thế kỷ XIX.",
+            "Khủng hoảng kinh tế tư bản chủ nghĩa."
+        ],
+        "answer": "Tiền đề khoa học tự nhiên, tư tưởng và lí luận."
+    },
+    {
+        "id": 10,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Tiền đề lí luận trực tiếp dẫn đến sự ra đời Chủ nghĩa xã hội khoa học là:",
+        "options": [
+            "Triết học cổ điển Đức.",
+            "Kinh tế chính trị học cổ điển Anh.",
+            "Chủ nghĩa xã hội không tưởng – phê phán Pháp.",
+            "Cả A, B và C."
+        ],
+        "answer": "Chủ nghĩa xã hội không tưởng – phê phán Pháp."
+    },
+    {
+        "id": 11,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "C. Mác và Ph. Ănghen đã tiếp thu các giá trị của nền triết học cổ điển Đức, Kinh tế học cổ điển Anh và kho tàng tri thức của nhân loại để trở thành:",
+        "options": [
+            "Những nhà lãnh đạo phong trào công nhân kiệt xuất nhất.",
+            "Những nhà khoa học thiên tài, những nhà cách mạng vĩ đại nhất thời đại.",
+            "Những nhà tư tưởng vĩ đại nhất của giai cấp tư sản.",
+            "Những người sáng lập ra Quốc tế I và Quốc tế II."
+        ],
+        "answer": "Những nhà khoa học thiên tài, những nhà cách mạng vĩ đại nhất thời đại."
+    },
+    {
+        "id": 12,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Luận điểm: \"Đó là người kế thừa chính đáng của tất cả những cái tốt đẹp nhất mà loài người đã tạo ra hồi thế kỷ XIX đó là triết học Đức, KTCT học Anh, CNXHKH Pháp\" được trích trong tác phẩm \"Ba nguồn gốc và ba bộ phận cấu thành của chủ nghĩa Mác\" là của ai?",
+        "options": [
+            "C. Mác",
+            "Ph. Ănghen",
+            "V.I. Lênin",
+            "Hồ Chí Minh"
+        ],
+        "answer": "V.I. Lênin"
+    },
+    {
+        "id": 13,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Vào những năm 40 của thế kỷ XIX, dưới tác động của nền đại công nghiệp đã làm cho phương thức sản xuất tư bản chủ nghĩa có bước phát triển vượt bậc, dẫn đến mâu thuẫn giữa lực lượng sản xuất mang tính chất xã hội hóa cao với quan hệ sản xuất dựa trên chế độ chiếm hữu tư nhân TBCN về tư liệu sản xuất bộc lộ gay gắt. Đây là điều kiện gì dẫn đến sự ra đời CNXHKH?",
+        "options": [
+            "Tiền đề khoa học tự nhiên.",
+            "Điều kiện chính trị - xã hội.",
+            "Điều kiện Kinh tế.",
+            "Tiền đề lý luận."
+        ],
+        "answer": "Điều kiện Kinh tế."
+    },
+    {
+        "id": 14,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Nhận định: \"Giai cấp tư sản trong quá trình thống trị giai cấp chưa đầy một thế kỷ đã tạo ra những lực lượng sản xuất nhiều hơn và đồ sộ hơn lực lượng sản xuất của tất cả các thế hệ trước kia gộp lại\" là của ai?",
+        "options": [
+            "C. Mác - Ănghen.",
+            "V.I. Lênin.",
+            "R. Oen.",
+            "Xanh Ximông."
+        ],
+        "answer": "C. Mác - Ănghen."
+    },
+    {
+        "id": 15,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Cùng với quá trình phát triển của nền đại công nghiệp, sự ra đời của 2 giai cấp luôn có lợi ích cơ bản đối lập nhau đó là:",
+        "options": [
+            "Giai cấp chủ nô và giai cấp nô lệ.",
+            "Giai cấp địa chủ và giai cấp nông dân.",
+            "Giai cấp tư sản và giai cấp công nhân.",
+            "Giai cấp thống trị và giai cấp bị trị."
+        ],
+        "answer": "Giai cấp tư sản và giai cấp công nhân."
+    },
+    {
+        "id": 16,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Khẩu hiệu đấu tranh của phong trào công nhân ở thành phố Lion (Pháp) năm 1831 là \"Sống có việc làm hay chết trong đấu tranh\", đến năm 1834 khẩu hiệu đã chuyển sang mục đích chính trị đó là:",
+        "options": [
+            "Vô sản tất cả các nước đoàn kết lại.",
+            "Lật đổ ách thống trị của giai cấp tư sản.",
+            "Cộng hòa hay là chết.",
+            "Ruộng đất cho nông dân, nhà máy cho công nhân."
+        ],
+        "answer": "Cộng hòa hay là chết."
+    },
+    {
+        "id": 17,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Sự phát triển nhanh chóng có tính chính trị của phong trào công nhân diễn vào những năm 40 của thế kỷ XIX đã minh chứng điều gì?",
+        "options": [
+            "Sự suy yếu của chủ nghĩa tư bản giai đoạn tự do cạnh tranh.",
+            "Lần đầu tiên giai cấp công nhân xuất hiện như một lực lượng chính trị độc lập hướng thẳng mũi nhọn của cuộc đấu tranh vào giai cấp tư sản (Giải phóng giai cấp công nhân).",
+            "Chủ nghĩa Mác đã thâm nhập sâu rộng vào phong trào công nhân.",
+            "Giai cấp công nhân đã giành được chính quyền ở một số quốc gia."
+        ],
+        "answer": "Lần đầu tiên giai cấp công nhân xuất hiện như một lực lượng chính trị độc lập hướng thẳng mũi nhọn của cuộc đấu tranh vào giai cấp tư sản (Giải phóng giai cấp công nhân)."
+    },
+    {
+        "id": 18,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Điều kiện chủ quan để Chủ nghĩa xã hội khoa học ra đời là:",
+        "options": [
+            "Sự phát triển của lực lượng sản xuất.",
+            "Mâu thuẫn giữa vô sản và tư sản.",
+            "Phong trào đấu tranh của giai cấp công nhân.",
+            "Vai trò của C. Mác – Ănghen."
+        ],
+        "answer": "Vai trò của C. Mác – Ănghen."
+    },
+    {
+        "id": 19,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Sự chuyển biến lập trường triết học và chính trị của C. Mác và Ph. Ănghen vào những năm 1843 – 1848 là:",
+        "options": [
+            "Chuyển từ thế giới quan duy vật sang duy tâm, từ XHCN sang dân chủ cách mạng.",
+            "Chuyển từ thế giới quan duy tâm sang thế giới quan duy vật, từ dân chủ cách mạng sang chủ nghĩa xã hội.",
+            "Chuyển từ triết học Cổ điển Đức sang Chủ nghĩa xã hội không tưởng Pháp.",
+            "Chuyển từ chủ nghĩa xã hội không tưởng sang chủ nghĩa xã hội khoa học."
+        ],
+        "answer": "Chuyển từ thế giới quan duy tâm sang thế giới quan duy vật, từ dân chủ cách mạng sang chủ nghĩa xã hội."
+    },
+    {
+        "id": 20,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Ba phát kiến vĩ đại của C. Mác và Ph. Ănghen là:",
+        "options": [
+            "Chủ nghĩa duy vật biện chứng, Kinh tế chính trị học, Chủ nghĩa xã hội khoa học.",
+            "Chủ nghĩa duy vật lịch sử, Học thuyết giá trị thặng dư, Học thuyết Sứ mệnh lịch sử của giai cấp công nhân.",
+            "Học thuyết giá trị, Học thuyết đấu tranh giai cấp, Học thuyết nhà nước.",
+            "Chủ nghĩa duy vật siêu hình, Học thuyết lợi nhuận, Học thuyết Sứ mệnh lịch sử của giai cấp công nhân."
+        ],
+        "answer": "Chủ nghĩa duy vật lịch sử, Học thuyết giá trị thặng dư, Học thuyết Sứ mệnh lịch sử của giai cấp công nhân."
+    },
+    {
+        "id": 21,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Tác phẩm nào đánh dấu sự ra đời của Chủ nghĩa xã hội khoa học?",
+        "options": [
+            "Hệ tư tưởng Đức.",
+            "Tình cảnh giai cấp công nhân Anh.",
+            "Bộ Tư bản.",
+            "Tuyên ngôn của Đảng Cộng sản."
+        ],
+        "answer": "Tuyên ngôn của Đảng Cộng sản."
+    },
+    {
+        "id": 22,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Tác phẩm \"Tuyên ngôn của Đảng Cộng sản\" được xem là:",
+        "options": [
+            "Văn kiện đầu tiên trình bày về chủ nghĩa duy vật lịch sử.",
+            "Tác phẩm vạch trần bản chất bóc lột của chủ nghĩa tư bản.",
+            "Tác phẩm kinh điển chủ yếu của CNXHKH và cũng là cương lĩnh chính trị đầu tiên của phong trào công nhân và các Đảng Cộng sản.",
+            "Tác phẩm tổng kết kinh nghiệm của Công xã Pari."
+        ],
+        "answer": "Tác phẩm kinh điển chủ yếu của CNXHKH và cũng là cương lĩnh chính trị đầu tiên của phong trào công nhân và các Đảng Cộng sản."
+    },
+    {
+        "id": 23,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Quá trình phát triển từ Chủ nghĩa xã hội không tưởng trở thành Chủ nghĩa xã hội khoa học là công lao của:",
+        "options": [
+            "V.I. Lênin.",
+            "C. Mác – Ănghen.",
+            "Hồ Chí Minh.",
+            "Các nhà triết học cổ điển Đức."
+        ],
+        "answer": "C. Mác – Ănghen."
+    },
+    {
+        "id": 24,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Ph. Ănghen đã luận chứng sự ra đời và phát triển của CNXHKH từ không tưởng đến khoa học trong tác phẩm nào (1878)?",
+        "options": [
+            "Nguồn gốc của gia đình, của chế độ tư hữu và của nhà nước.",
+            "Biện chứng của tự nhiên.",
+            "Chống Đuyrinh.",
+            "Gia đình thần thánh."
+        ],
+        "answer": "Chống Đuyrinh."
+    },
+    {
+        "id": 25,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Từ khi ra đời cho đến nay, Chủ nghĩa xã hội khoa học đã phát triển qua các giai đoạn cơ bản nào?",
+        "options": [
+            "Mác – Ănghen hình thành -> Lênin phát triển -> Stalin bảo vệ.",
+            "Lênin sáng lập -> Các Đảng Cộng sản vận dụng -> Hiện nay.",
+            "Mác – Ănghen tạo ra CNXHKH -> Lênin bảo vệ, vận dụng, phát triển CNXHKH -> Sự vận dụng phát triển sáng tạo CNXHKH từ sau khi Lênin mất đến nay.",
+            "C. Mác khởi xướng -> Ph. Ănghen hoàn thiện -> V.I. Lênin bảo vệ."
+        ],
+        "answer": "Mác – Ănghen tạo ra CNXHKH -> Lênin bảo vệ, vận dụng, phát triển CNXHKH -> Sự vận dụng phát triển sáng tạo CNXHKH từ sau khi Lênin mất đến nay."
+    },
+    {
+        "id": 26,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Ai là người có công lao lớn nhất làm cho Chủ nghĩa xã hội khoa học từ học thuyết trở thành hiện thực sinh động vĩ đại trên thế giới?",
+        "options": [
+            "C. Mác.",
+            "Ph. Ănghen.",
+            "V.I. Lênin.",
+            "J. Stalin."
+        ],
+        "answer": "V.I. Lênin."
+    },
+    {
+        "id": 27,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Phát kiến vĩ đại nào của C. Mác và Ph. Ănghen đã luận chứng và khẳng định về sự diệt vong không thể tránh khỏi của Chủ nghĩa tư bản và sự thắng lợi tất yếu của Chủ nghĩa xã hội?",
+        "options": [
+            "Chủ nghĩa duy vật lịch sử.",
+            "Học thuyết giá trị thặng dư.",
+            "Học thuyết sứ mệnh lịch sử của giai cấp công nhân.",
+            "Học thuyết hình thái kinh tế - xã hội."
+        ],
+        "answer": "Học thuyết sứ mệnh lịch sử của giai cấp công nhân."
+    },
+    {
+        "id": 28,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Câu khẩu hiệu: “Vô sản tất cả các nước và tất cả các dân tộc bị áp bức đoàn kết lại!” là lời kêu gọi của ai?",
+        "options": [
+            "C. Mác.",
+            "Ph. Ănghen.",
+            "V.I. Lênin.",
+            "Hồ Chí Minh."
+        ],
+        "answer": "V.I. Lênin."
+    },
+    {
+        "id": 29,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Đối tượng nghiên cứu của Chủ nghĩa xã hội khoa học là:",
+        "options": [
+            "Các quy luật chung nhất của tự nhiên, xã hội và tư duy.",
+            "Các quy luật kinh tế của phương thức sản xuất tư bản chủ nghĩa.",
+            "Những quy luật và tính quy luật chính trị - xã hội của quá trình phát sinh, hình thành, phát triển hình thái kinh tế - xã hội cộng sản chủ nghĩa (gắn với sứ mệnh lịch sử của giai cấp công nhân).",
+            "Quá trình hình thành và phát triển của các hình thái kinh tế - xã hội trong lịch sử."
+        ],
+        "answer": "Những quy luật và tính quy luật chính trị - xã hội của quá trình phát sinh, hình thành, phát triển hình thái kinh tế - xã hội cộng sản chủ nghĩa (gắn với sứ mệnh lịch sử của giai cấp công nhân)."
+    },
+    {
+        "id": 30,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Chủ nghĩa xã hội khoa học sử dụng phương pháp luận chung nhất nào để luận giải về sứ mệnh lịch sử của giai cấp công nhân và về hình thái kinh tế - xã hội cộng sản chủ nghĩa?",
+        "options": [
+            "Chủ nghĩa duy vật siêu hình.",
+            "Phương pháp lôgic và lịch sử.",
+            "Phương pháp khảo sát và phân tích thực tiễn.",
+            "Chủ nghĩa duy vật biện chứng và Chủ nghĩa duy vật lịch sử của Triết học Mác – Lênin."
+        ],
+        "answer": "Chủ nghĩa duy vật biện chứng và Chủ nghĩa duy vật lịch sử của Triết học Mác – Lênin."
+    },
+    {
+        "id": 31,
+        "chapter": 1,
+        "chapterTitle": "Chương 1: Nhập môn Chủ nghĩa Xã hội Khoa học",
+        "question": "Việc nghiên cứu, học tập môn Chủ nghĩa xã hội khoa học có ý nghĩa về mặt:",
+        "options": [
+            "Lý luận và nhận thức.",
+            "Thực tiễn và chính trị.",
+            "Lí luận và thực tiễn.",
+            "Khoa học và cách mạng."
+        ],
+        "answer": "Lí luận và thực tiễn."
+    },
+    {
+        "id": 32,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Phạm trù nào được coi là trung tâm nguyên lý xuất phát của CNXHKH và cũng là trọng điểm của cuộc đấu tranh tư tưởng lí luận trong thời đại ngày nay?",
+        "options": [
+            "Sứ mệnh lịch sử của Đảng Cộng sản.",
+            "Sứ mệnh lịch sử của dân tộc.",
+            "Sứ mệnh lịch sử của giai cấp công nhân.",
+            "Sứ mệnh lịch sử của giai cấp nông dân."
+        ],
+        "answer": "Sứ mệnh lịch sử của giai cấp công nhân."
+    },
+    {
+        "id": 33,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Điền vào chỗ trống: “GCCN là 1 tập đoàn Xã hội hình thành, phát triển cùng với quá trình phát triển......(i).....hiện đại, họ lao động bằng......(ii)......ngày càng hiện đại và gắn liền với quá trình......(iii).......hiện đại, là đại diện cho LLSX và PTSX tiên tiến”.",
+        "options": [
+            "i. nông nghiệp – ii. công cụ – iii. sản xuất",
+            "i. công nghiệp – ii. phương thức công nghiệp – iii. sản xuất vật chất",
+            "i. dịch vụ – ii. công nghệ – iii. quản lý",
+            "i. đại công nghiệp – ii. máy móc – iii. lưu thông hàng hóa"
+        ],
+        "answer": "i. công nghiệp – ii. phương thức công nghiệp – iii. sản xuất vật chất"
+    },
+    {
+        "id": 34,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Mác và Ănghen đã vận dụng những phát kiến nào để xây dựng luận chứng về sứ mệnh lịch sử của GCCN?",
+        "options": [
+            "CNDV Biện chứng và CNDV Lịch sử.",
+            "Học thuyết giá trị và Học thuyết giá trị thặng dư.",
+            "CNDV Lịch sử và Học thuyết GTTD.",
+            "CNDV Biện chứng và Học thuyết GTTD."
+        ],
+        "answer": "CNDV Lịch sử và Học thuyết GTTD."
+    },
+    {
+        "id": 35,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Điền vào chỗ trống: GCCN thông qua những chính đảng tiên phong....(i).....nhân dân lao động, đấu tranh xóa bỏ CNTB, xóa bỏ chế độ người bóc lột người, giải phóng GCCN NDLĐ khỏi áp bức bóc lột, nghèo nàn, lạc hậu xây dựng XHCSCN văn minh.",
+        "options": [
+            "i. Tập hợp, Liên minh",
+            "i. Tổ chức, Lãnh đạo",
+            "i. Giáo dục, Định hướng",
+            "i. Quản lý, Giác ngộ"
+        ],
+        "answer": "i. Tổ chức, Lãnh đạo"
+    },
+    {
+        "id": 36,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "GCCN là giai cấp đại biểu cho Lực lượng sản xuất (LLSX) và Phương thức sản xuất (PTSX):",
+        "options": [
+            "Lạc hậu.",
+            "Đương đại.",
+            "Tiên tiến.",
+            "Trung bình."
+        ],
+        "answer": "Tiên tiến."
+    },
+    {
+        "id": 37,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Sứ mệnh lịch sử của GCCN được quy định và thực hiện bởi:",
+        "options": [
+            "Sự lãnh đạo của Đảng Cộng sản.",
+            "Năng lực quản lý xã hội của giai cấp công nhân.",
+            "Điều kiện khách quan và Điều kiện chủ quan.",
+            "Sự suy yếu của giai cấp tư sản."
+        ],
+        "answer": "Điều kiện khách quan và Điều kiện chủ quan."
+    },
+    {
+        "id": 38,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Điều kiện khách quan quy định sứ mệnh lịch sử của GCCN là do:",
+        "options": [
+            "Số lượng và chất lượng của GCCN.",
+            "Mâu thuẫn giữa GCCN và GCTS ngày càng gay gắt.",
+            "Địa vị kinh tế và địa vị Chính trị - Xã hội của GCCN.",
+            "Sự phát triển vượt bậc của khoa học kỹ thuật."
+        ],
+        "answer": "Địa vị kinh tế và địa vị Chính trị - Xã hội của GCCN."
+    },
+    {
+        "id": 39,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Điều kiện chủ quan để GCCN thực hiện thắng lợi Sứ mệnh lịch sử là:",
+        "options": [
+            "Sự ủng hộ của các giai cấp, tầng lớp khác.",
+            "Sự phát triển của bản thân GCCN và vai trò của ĐCS.",
+            "Sự liên minh chặt chẽ giữa công nhân và nông dân.",
+            "Sự khủng hoảng trầm trọng của chủ nghĩa tư bản."
+        ],
+        "answer": "Sự phát triển của bản thân GCCN và vai trò của ĐCS."
+    },
+    {
+        "id": 40,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "GCCN có lợi ích cơ bản thống nhất với lợi ích của đại bộ phận đa số nhân dân lao động đối nghịch với giai cấp nào?",
+        "options": [
+            "Giai cấp phong kiến.",
+            "Tầng lớp trí thức.",
+            "Giai cấp Tư sản.",
+            "Giai cấp tiểu tư sản."
+        ],
+        "answer": "Giai cấp Tư sản."
+    },
+    {
+        "id": 41,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Mâu thuẫn giữa LLSX mang tính Xã hội hóa cao và QHSX dựa trên chế độ chiếm hữu tư nhân TBCN về TLSX biểu hiện về mặt xã hội là mâu thuẫn của:",
+        "options": [
+            "GCCN và giai cấp nông dân.",
+            "Các dân tộc thuộc địa và chủ nghĩa đế quốc.",
+            "GCCN và GCTS.",
+            "GCTS và giai cấp địa chủ."
+        ],
+        "answer": "GCCN và GCTS."
+    },
+    {
+        "id": 42,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Nguồn gốc sự giàu có của các nhà tư bản là do:",
+        "options": [
+            "Sự thông minh, nhạy bén trong kinh doanh.",
+            "Bóc lột ngày càng nhiều hơn GTTD của GCCN.",
+            "Áp dụng các thành tựu khoa học kỹ thuật.",
+            "Sự trao đổi không ngang giá trên thị trường."
+        ],
+        "answer": "Bóc lột ngày càng nhiều hơn GTTD của GCCN."
+    },
+    {
+        "id": 43,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "GCCN là 1 giai cấp có tư cách là 1 GC cách mạng thực hiện sứ mệnh lịch sử thế giới có mấy đặc điểm chủ yếu?",
+        "options": [
+            "2 Đặc điểm.",
+            "3 Đặc điểm chủ yếu.",
+            "4 Đặc điểm.",
+            "5 Đặc điểm."
+        ],
+        "answer": "3 Đặc điểm chủ yếu."
+    },
+    {
+        "id": 44,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Điền vào chỗ trống: “GCCN là GC....(i).....mà có tinh thần.....(ii)......”",
+        "options": [
+            "i. lao động – ii. sáng tạo.",
+            "i. sản xuất – ii. đoàn kết.",
+            "i. Tiên phong – ii. Cách mạng.",
+            "i. công nghiệp – ii. kỷ luật."
+        ],
+        "answer": "i. Tiên phong – ii. Cách mạng."
+    },
+    {
+        "id": 45,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Mác và Ănghen khẳng định: “Trong tất cả các giai cấp hiện đang đối lập với tư sản thì chỉ có......(i)......là thực sự cách mạng còn các GC còn lại đều suy tàn và tiêu vong cùng với sự phát triển của đại công nghiệp, GCVS lại là......(ii).....của bản thân của nền đại công nghiệp.”",
+        "options": [
+            "i. Công nhân – ii. cơ sở.",
+            "i. Vô sản – ii. Sản phẩm.",
+            "i. Nông dân – ii. kết quả.",
+            "i. Tri thức – ii. động lực."
+        ],
+        "answer": "i. Vô sản – ii. Sản phẩm."
+    },
+    {
+        "id": 46,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "“Thực hiện sứ mệnh giải phóng thế giới ấy – đó là sứ mệnh lịch sử của GCCN hiện đại.” Luận điểm này là của ai?",
+        "options": [
+            "C.Mác",
+            "Ph.Ănghen",
+            "V.I.Lênin",
+            "Hồ Chí Minh"
+        ],
+        "answer": "C.Mác"
+    },
+    {
+        "id": 47,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Điểm tương đồng giữa GCCN ở các nước TBCN hiện nay so với GCCN thế kỉ XIX là:",
+        "options": [
+            "Là lực lượng duy nhất có khả năng lật đổ CNTB.",
+            "Sở hữu một phần tư liệu sản xuất của xã hội.",
+            "LLSX hàng đầu của XH hiện đại; Là chủ thể của quá trình sản xuất hiện đại; Ở các nước TBCN hiện nay, GCCN vẫn bị GCTS bóc lột GTTD.",
+            "Có đời sống vật chất được nâng cao đáng kể."
+        ],
+        "answer": "LLSX hàng đầu của XH hiện đại; Là chủ thể của quá trình sản xuất hiện đại; Ở các nước TBCN hiện nay, GCCN vẫn bị GCTS bóc lột GTTD."
+    },
+    {
+        "id": 48,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Những biến đổi và khác biệt của GCCN ở các nước TBCN hiện nay so với GCCN thế kỉ XIX là:",
+        "options": [
+            "Trở thành giai cấp làm chủ xã hội trên thực tế.",
+            "Không còn là lực lượng tiên phong của cách mạng.",
+            "Xu hướng trí tuệ hóa tăng nhanh và 1 bộ phận tham gia vào sở hữu 1 lượng TLSX của XH thông qua chế độ cổ phần hóa.",
+            "Hoàn toàn thoát khỏi sự bóc lột của giai cấp tư sản."
+        ],
+        "answer": "Xu hướng trí tuệ hóa tăng nhanh và 1 bộ phận tham gia vào sở hữu 1 lượng TLSX của XH thông qua chế độ cổ phần hóa."
+    },
+    {
+        "id": 49,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Nhân tố chủ quan quan trọng nhất để GCCN thực hiện thắng lợi SMLS là:",
+        "options": [
+            "Trình độ học vấn, chuyên môn của GCCN.",
+            "Sự ủng hộ của các lực lượng tiến bộ trên thế giới.",
+            "Vai trò lãnh đạo của ĐCS.",
+            "Sự liên minh công - nông - trí thức."
+        ],
+        "answer": "Vai trò lãnh đạo của ĐCS."
+    },
+    {
+        "id": 50,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Sự lãnh đạo của ĐCS là:",
+        "options": [
+            "Nhân tố khách quan quyết định thắng lợi của cách mạng.",
+            "Tiền đề để xây dựng khối liên minh công nông.",
+            "Nhân tố chủ quan quan trọng nhất để giải phóng công nhân thực hiện thắng lợi SMLS.",
+            "Cơ sở lý luận cho phong trào công nhân quốc tế."
+        ],
+        "answer": "Nhân tố chủ quan quan trọng nhất để giải phóng công nhân thực hiện thắng lợi SMLS."
+    },
+    {
+        "id": 51,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Yếu tố nào giữ vai trò quyết định nhất tinh thần cách mạng triệt để của GCCN?",
+        "options": [
+            "GCCN bị bóc lột nặng nề nhất trong xã hội tư bản.",
+            "GCCN là GC đại biểu cho TLSX và PTSX tiên tiến.",
+            "GCCN có số lượng đông đảo nhất trong xã hội.",
+            "GCCN có tính tổ chức, kỷ luật cao nhất."
+        ],
+        "answer": "GCCN là GC đại biểu cho TLSX và PTSX tiên tiến."
+    },
+    {
+        "id": 52,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Phương thức đấu tranh của GCCN chuyển từ tự phát sang tự giác khi có:",
+        "options": [
+            "Sự áp bức, bóc lột đến mức cùng cực.",
+            "Sự ra đời của các tổ chức Công đoàn.",
+            "Lí luận CNXHKH và ĐCS lãnh đạo.",
+            "Sự ủng hộ của nông dân và các tầng lớp khác."
+        ],
+        "answer": "Lí luận CNXHKH và ĐCS lãnh đạo."
+    },
+    {
+        "id": 53,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Quy luật chung phổ biến cho sự ra đời của ĐCS là sự kết hợp:",
+        "options": [
+            "CN Mác-Lênin và phong trào yêu nước.",
+            "Phong trào công nhân và phong trào yêu nước.",
+            "CN Mác-Lênin và phong trào công nhân.",
+            "Chủ nghĩa yêu nước và phong trào công nhân."
+        ],
+        "answer": "CN Mác-Lênin và phong trào công nhân."
+    },
+    {
+        "id": 54,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "ĐCS tổ chức sinh hoạt theo nguyên tắc cơ bản nào?",
+        "options": [
+            "Hiệp thương dân chủ.",
+            "Thiểu số phục tùng đa số.",
+            "Tập trung dân chủ.",
+            "Tự phê bình và phê bình."
+        ],
+        "answer": "Tập trung dân chủ."
+    },
+    {
+        "id": 55,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "ĐCS là đội tiên phong của: đại biểu trung thành.......(i)..........của GCCN và nhân dân lao động, Đảng lấy CN Mác – Lênin làm nền tảng tư tưởng và kim chỉ nam cho hành động...",
+        "options": [
+            "i. ý chí.",
+            "i. nguyện vọng.",
+            "i. lợi ích.",
+            "i. lý tưởng."
+        ],
+        "answer": "i. lợi ích."
+    },
+    {
+        "id": 56,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "ĐCS bao gồm những ...(i)... trong giai cấp công nhân được trang bị lí luận...(ii)... cách mạng:",
+        "options": [
+            "i. Cá nhân ưu tú – ii. Thực tiễn.",
+            "i. Người tiên phong – ii. Khoa học.",
+            "i. Lãnh đạo – ii. Chủ nghĩa.",
+            "i. Quần chúng xuất sắc – ii. Đấu tranh."
+        ],
+        "answer": "i. Người tiên phong – ii. Khoa học."
+    },
+    {
+        "id": 57,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "ĐCS Việt Nam ra đời là sự kết hợp giữa:",
+        "options": [
+            "CN Mác-Lênin và phong trào công nhân.",
+            "Tư tưởng Hồ Chí Minh và phong trào yêu nước.",
+            "CN Mác-Lênin với PT công nhân và PT yêu nước.",
+            "Phong trào công nhân và phong trào nông dân."
+        ],
+        "answer": "CN Mác-Lênin với PT công nhân và PT yêu nước."
+    },
+    {
+        "id": 58,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "ĐCS Việt Nam do ai sáng lập, lãnh đạo và rèn luyện?",
+        "options": [
+            "Trường Chinh.",
+            "Lê Duẩn.",
+            "Hồ Chí Minh.",
+            "Trần Phú."
+        ],
+        "answer": "Hồ Chí Minh."
+    },
+    {
+        "id": 59,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "ĐCS Việt Nam là 1 .....(i).... to lớn đang phát triển bao gồm những người lao động...(ii)....làm công hưởng lương trong các loại hình sản xuất kinh doanh và dịch vụ công nghiệp hoặc SX-KD có tính chất công nghiệp:",
+        "options": [
+            "i. Giai cấp – ii. phổ thông.",
+            "i. Tập đoàn – ii. trí óc.",
+            "i. LLSX – ii. chân tay và trí óc.",
+            "i. Lực lượng – ii. công nghiệp."
+        ],
+        "answer": "i. LLSX – ii. chân tay và trí óc."
+    },
+    {
+        "id": 60,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "GCCN Việt Nam ra đời và phát triển gắn liền với:",
+        "options": [
+            "Quá trình phát triển của nền công nghiệp dân tộc.",
+            "Chính sách khai thác thuộc địa của thực dân Pháp ở Việt Nam.",
+            "Sự sụp đổ của chế độ phong kiến Việt Nam.",
+            "Sự ra đời của Đảng Cộng sản Việt Nam."
+        ],
+        "answer": "Chính sách khai thác thuộc địa của thực dân Pháp ở Việt Nam."
+    },
+    {
+        "id": 61,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Đại bộ phận của GCCN Việt Nam xuất phát từ:",
+        "options": [
+            "Giai cấp tư sản.",
+            "Tầng lớp thợ thủ công.",
+            "GCCN và các tầng lớp lao động xã hội khác.",
+            "Tầng lớp trí thức, tiểu tư sản."
+        ],
+        "answer": "GCCN và các tầng lớp lao động xã hội khác."
+    },
+    {
+        "id": 62,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "ĐCS Việt Nam là đội tiên phong của GCCN đồng thời là đội tiên phong của nhân dân lao động và của toàn dân tộc Việt Nam: đại biểu ....(i).... của GCCN và NDLĐ và cả dân tộc, Đảng lấy CN Mác-Lênin làm tư tưởng, Hồ Chí Minh làm tư tưởng nền tảng và kim chỉ nam của ngành đổi lấy......(ii)...... làm nguyên tắc tổ chức cơ bản của đảng:",
+        "options": [
+            "i. tiếng nói – ii. tự phê bình.",
+            "i. nguyện vọng – ii. đoàn kết.",
+            "i. trung thành lợi ích – ii. tập trung dân chủ.",
+            "i. quyền lợi – ii. hiệp thương dân chủ."
+        ],
+        "answer": "i. trung thành lợi ích – ii. tập trung dân chủ."
+    },
+    {
+        "id": 63,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Đảng ta xác định: “GCCN nước ta có.....(i).....to lớn, là giai cấp lãnh đạo CM thông qua đội tiền phong là ĐCS VN. GC đại diện cho.....(ii)....GC tiên phong trong sự nghiệp xây dựng CNXH lực lượng....(iii)....trong sự nghiệp CNH-HĐH đổi mới, lực lượng ......(iv)..... trong liên minh GCCN với GCND và đội ngũ trí thức đến sự lãnh đạo của Đảng”:",
+        "options": [
+            "i. quy mô – ii. quyền lợi – iii. then chốt – iv. cơ bản",
+            "i. SMLS – ii. PT tiên tiến – iii. đi đầu – iv. nòng cốt",
+            "i. vai trò – ii. PTSX – iii. đi đầu – iv. trọng tâm",
+            "i. SMLS – ii. QHSX – iii. chủ chốt – iv. nòng cốt"
+        ],
+        "answer": "i. SMLS – ii. PT tiên tiến – iii. đi đầu – iv. nòng cốt"
+    },
+    {
+        "id": 64,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Đại hội XIII của Đảng xác định: “ Xây dụng GCCN Việt Nam hiện đại, lớn mạnh, nâng cao bản lĩnh .....(i).....trình độ học vấn, kĩ năng nghề nghiệp, ... tăng cường giáo dục....(ii)....cho giai cấp công nhân... bảo vệ quyền, lợi ích hợp pháp, chính đáng của GCCN”:",
+        "options": [
+            "i. giai cấp – ii. lý luận",
+            "i. chuyên môn – ii. tay nghề",
+            "i. Chính trị - ii. Chính trị tư tưởng",
+            "i. cách mạng – ii. đạo đức"
+        ],
+        "answer": "i. Chính trị - ii. Chính trị tư tưởng"
+    },
+    {
+        "id": 65,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Đại hội XIII của Đảng xác định: “Tiếp tục đẩy mạnh......(i)......toàn diện, tăng cường bản chất của GCCN của Đảng, đổi mới.....(ii)......nâng cao năng lực hành động cầm quyền của Đảng”:",
+        "options": [
+            "i. Xây dựng đất nước – ii. tư duy",
+            "i. Công nghiệp hóa – ii. công nghệ",
+            "i. Chỉnh đốn Đảng – ii. phong cách làm việc",
+            "i. Xây dựng Đảng toàn diện – ii. Phương thức lãnh đạo"
+        ],
+        "answer": "i. Xây dựng Đảng toàn diện – ii. Phương thức lãnh đạo"
+    },
+    {
+        "id": 66,
+        "chapter": 2,
+        "chapterTitle": "Chương 2: Sứ mệnh Lịch sử của Giai cấp Công nhân",
+        "question": "Đại hội XIII của Đảng nêu rõ quan điểm, xây dựng Đảng ta thực sự là ......(i)......là lực lượng....(ii).....đủ sức mạnh lãnh đạo GGCN và toàn thể nhân dân tiến lên xây dựng đất nước giàu đẹp:",
+        "options": [
+            "i. Lãnh đạo tuyệt đối – ii. đoàn kết",
+            "i. Tiền phong – ii. chủ chốt",
+            "i. Hạt nhân chính trị - ii. Nòng cốt",
+            "i. Cơ sở vững chắc – ii. tiên quyết"
+        ],
+        "answer": "i. Hạt nhân chính trị - ii. Nòng cốt"
+    },
+    {
+        "id": 67,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Chủ nghĩa xã hội (CNXH) thường được tiếp cận từ các góc độ nào?",
+        "options": [
+            "2 góc độ: Là 1 phong trào, Là 1 khoa học.",
+            "3 góc độ: Là 1 trào lưu, Là 1 khoa học, Là 1 chế độ Xã hội.",
+            "4 góc độ: Là 1 phong trào, Là 1 trào lưu, Là 1 khoa học, Là 1 chế độ Xã hội.",
+            "5 góc độ: Là 1 phong trào, Là 1 trào lưu, Là 1 khoa học, Là 1 hệ tư tưởng, Là 1 chế độ Xã hội."
+        ],
+        "answer": "4 góc độ: Là 1 phong trào, Là 1 trào lưu, Là 1 khoa học, Là 1 chế độ Xã hội."
+    },
+    {
+        "id": 68,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "CNXH là giai đoạn nào của hình thái Kinh tế Cộng sản chủ nghĩa (CSCN)?",
+        "options": [
+            "Giai đoạn mở đầu.",
+            "Giai đoạn Thấp.",
+            "Giai đoạn Cao.",
+            "Giai đoạn Trung gian."
+        ],
+        "answer": "Giai đoạn Thấp."
+    },
+    {
+        "id": 69,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Sự thay thế hình thái Kinh tế TBCN bằng hình thái Kinh tế CSCN được thực hiện thông qua:",
+        "options": [
+            "Đấu tranh nghị trường.",
+            "Cải cách kinh tế.",
+            "Tiến hóa xã hội.",
+            "Cách mạng XHCN."
+        ],
+        "answer": "Cách mạng XHCN."
+    },
+    {
+        "id": 70,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "CNXH ra đời xuất phát từ những điều kiện chủ yếu nào?",
+        "options": [
+            "Điều kiện Kinh tế và Điều kiện Chính trị - Xã hội.",
+            "Điều kiện Văn hóa và Điều kiện Kinh tế.",
+            "Điều kiện Tự nhiên và Điều kiện Xã hội.",
+            "Điều kiện Lịch sử và Điều kiện Triết học."
+        ],
+        "answer": "Điều kiện Kinh tế và Điều kiện Chính trị - Xã hội."
+    },
+    {
+        "id": 71,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Chủ nghĩa Xã hội có những đặc trưng cơ bản nào (theo lý luận chung)?",
+        "options": [
+            "4 đặc trưng.",
+            "5 đặc trưng.",
+            "6 đặc trưng.",
+            "8 đặc trưng."
+        ],
+        "answer": "6 đặc trưng."
+    },
+    {
+        "id": 72,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Trong các đặc trưng của CNXH, đặc trưng nào (đặc trưng thứ 3) thể hiện bản chất của CNXH?",
+        "options": [
+            "CNXH giải phóng giai cấp, dân tộc, con người.",
+            "CNXH là chế độ Xã hội do nhân dân lao động làm chủ.",
+            "CNXH có nền kinh tế phát triển cao.",
+            "CNXH có nhà nước kiểu mới."
+        ],
+        "answer": "CNXH là chế độ Xã hội do nhân dân lao động làm chủ."
+    },
+    {
+        "id": 73,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "CNXH có một trong những đặc trưng cơ bản là:",
+        "options": [
+            "Giải phóng giai cấp, dân tộc, con người...",
+            "CNXH có nền kinh tế phát triển cao...",
+            "CNXH có nhà nước kiểu mới mang bản chất của GCCN đại biểu cho lợi ích, quyền lực và quyền lợi của nhân dân lao động.",
+            "Cả A, B và C đều đúng."
+        ],
+        "answer": "Cả A, B và C đều đúng."
+    },
+    {
+        "id": 74,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "C.Mác khẳng định: “Giữa Xã hội TBCN và Xã hội CSCN có 1 thời kì.....(i).....từ Xã hội nọ thành xã hội kia thích ứng với thời kì ấy là.....(ii).....”",
+        "options": [
+            "i. chuyển tiếp dài lâu / ii. nhà nước vô sản",
+            "i. Cải biến cách mạng / ii. quá độ chính trị",
+            "i. thay đổi căn bản / ii. quá độ kinh tế",
+            "i. đấu tranh giai cấp / ii. chuyên chính vô sản"
+        ],
+        "answer": "i. Cải biến cách mạng / ii. quá độ chính trị"
+    },
+    {
+        "id": 75,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Lênin khẳng định: “Về.....(i)....., không thể nghi ngờ gì được rằng giữa CNTB và CNCS có 1 thời kì.....(ii).....”",
+        "options": [
+            "i. nguyên tắc / ii. chuyển tiếp",
+            "i. lí luận / ii. quá độ nhất định",
+            "i. cơ bản / ii. đấu tranh",
+            "i. thực tiễn / ii. xây dựng"
+        ],
+        "answer": "i. lí luận / ii. quá độ nhất định"
+    },
+    {
+        "id": 76,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Thực chất của thời kì quá độ lên CNXH là:",
+        "options": [
+            "Sự thiết lập ngay lập tức chế độ công hữu về tư liệu sản xuất.",
+            "Xóa bỏ hoàn toàn mọi tàn tích của chủ nghĩa tư bản ngay lập tức.",
+            "Những tàn tích của xã hội cũ và những yếu tố mới của CNXH tồn tại đan xen trên tất cả các lĩnh vực của đời sống xã hội.",
+            "Sự phát triển mạnh mẽ của kinh tế thị trường tự do."
+        ],
+        "answer": "Những tàn tích của xã hội cũ và những yếu tố mới của CNXH tồn tại đan xen trên tất cả các lĩnh vực của đời sống xã hội."
+    },
+    {
+        "id": 77,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đặc điểm cơ bản của thời kì quá độ lên CNXH là:",
+        "options": [
+            "Thời kì cải tiến cách mạng, sâu sắc, triệt để từ xã hội cũ sang xã hội mới trên tất cả các lĩnh vực của đời sống xã hội xây dựng từng bước Cơ sở - Vật chất của CNXH.",
+            "Thời kì đấu tranh vũ trang gay gắt để giành và giữ chính quyền.",
+            "Thời kì chỉ tập trung vào phát triển kinh tế, bỏ qua các vấn đề chính trị.",
+            "Thời kì duy trì nguyên trạng xã hội cũ để từ từ chuyển đổi."
+        ],
+        "answer": "Thời kì cải tiến cách mạng, sâu sắc, triệt để từ xã hội cũ sang xã hội mới trên tất cả các lĩnh vực của đời sống xã hội xây dựng từng bước Cơ sở - Vật chất của CNXH."
+    },
+    {
+        "id": 78,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đặc điểm cơ bản về kinh tế trong thời kì quá độ lên CNXH là:",
+        "options": [
+            "Chỉ tồn tại duy nhất thành phần kinh tế nhà nước.",
+            "Xóa bỏ hoàn toàn kinh tế tư nhân.",
+            "Tồn tại nhiều thành phần kinh tế.",
+            "Tồn tại duy nhất thành phần kinh tế tập thể."
+        ],
+        "answer": "Tồn tại nhiều thành phần kinh tế."
+    },
+    {
+        "id": 79,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đặc điểm cơ bản về chính trị trong thời kì quá độ lên CNXH là:",
+        "options": [
+            "Xã hội hoàn toàn không còn giai cấp.",
+            "Chỉ còn tồn tại giai cấp công nhân.",
+            "Tồn tại nhiều giai cấp tầng lớp xã hội khác nhau.",
+            "Giai cấp tư sản nắm quyền lãnh đạo."
+        ],
+        "answer": "Tồn tại nhiều giai cấp tầng lớp xã hội khác nhau."
+    },
+    {
+        "id": 80,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đường lối cơ bản xuyên suốt của Cách mạng VN và cũng là điểm cốt yếu trong di sản tư tưởng Hồ Chí Minh là:",
+        "options": [
+            "Đấu tranh giai cấp triệt để.",
+            "Độc lập dân tộc gắn liền với CNXH.",
+            "Phát triển kinh tế thị trường.",
+            "Đoàn kết quốc tế rộng rãi."
+        ],
+        "answer": "Độc lập dân tộc gắn liền với CNXH."
+    },
+    {
+        "id": 81,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Cương lĩnh chính trị 1950 của Đảng ta xác định: “tiến hành cách mạng.....(i).....do GCCN lãnh đạo tiến lên CNXH.....(ii).....giai đoạn TBCN”:",
+        "options": [
+            "i. Vô sản / ii. trải qua",
+            "i. Giải phóng dân tộc / ii. không qua",
+            "i. Dân tộc, dân chủ, nhân dân / ii. bỏ qua chế độ",
+            "i. Dân chủ tư sản kiểu mới / ii. xuyên qua"
+        ],
+        "answer": "i. Dân tộc, dân chủ, nhân dân / ii. bỏ qua chế độ"
+    },
+    {
+        "id": 82,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Thời kì quá độ lên CNXH trên phạm vi cả nước ta bắt đầu từ năm nào?",
+        "options": [
+            "Năm 1930",
+            "Năm 1945",
+            "Năm 1954",
+            "Năm 1975"
+        ],
+        "answer": "Năm 1975"
+    },
+    {
+        "id": 83,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đảng ta xác định con đường đi lên của nước ta là sự phát triển quá độ lên CNXH bỏ qua chế độ TBCN tức là:",
+        "options": [
+            "Bỏ qua hoàn toàn việc phát triển lực lượng sản xuất của CNTB.",
+            "Bỏ qua chế độ áp bức bất công bóc lột chế độ TBCN, bỏ qua những thói hư tật xấu, những thiết chế, thể chế chính trị không phù hợp với chế độ XHCN.",
+            "Xóa bỏ hoàn toàn nền kinh tế hàng hóa, kinh tế thị trường.",
+            "Không tiếp thu bất cứ thành tựu khoa học kỹ thuật nào của CNTB."
+        ],
+        "answer": "Bỏ qua chế độ áp bức bất công bóc lột chế độ TBCN, bỏ qua những thói hư tật xấu, những thiết chế, thể chế chính trị không phù hợp với chế độ XHCN."
+    },
+    {
+        "id": 84,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đảng ta xác định: “Xã hội XHCN nào nhân dân ta xây dựng có mấy đặc trưng cơ bản”?",
+        "options": [
+            "5 đặc trưng cơ bản.",
+            "6 đặc trưng cơ bản.",
+            "7 đặc trưng cơ bản.",
+            "8 đặc trưng cơ bản."
+        ],
+        "answer": "8 đặc trưng cơ bản."
+    },
+    {
+        "id": 85,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đặc trưng nào (Đặc trưng 1) của xã hội XHCN mà nhân dân ta xây dựng còn được xác định là mục tiêu tổng quát của sự nghiệp xây dựng CNXH của nước ta?",
+        "options": [
+            "Có nền văn hóa tiên tiến, đậm đà bản sắc dân tộc.",
+            "Do nhân dân lao động làm chủ.",
+            "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh.",
+            "Con người có cuộc sống ấm no, tự do, hạnh phúc."
+        ],
+        "answer": "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
+    },
+    {
+        "id": 86,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đảng ta xác định đặc trưng về kinh tế (Đặc trưng 3) của xã hội XHCN mà nhân dân ta xây dựng là:",
+        "options": [
+            "Có nền kinh tế phát triển cao.",
+            "Có nền kinh tế tự cấp tự túc.",
+            "Có nền kinh tế nông nghiệp là chủ đạo.",
+            "Có nền kinh tế thị trường tự do hoàn toàn."
+        ],
+        "answer": "Có nền kinh tế phát triển cao."
+    },
+    {
+        "id": 87,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đảng ta xác định có mấy phương hướng xây dựng XHCN ở nước ta hiện nay?",
+        "options": [
+            "6 phương hướng.",
+            "7 phương hướng.",
+            "8 phương hướng.",
+            "9 phương hướng."
+        ],
+        "answer": "8 phương hướng."
+    },
+    {
+        "id": 88,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đảng ta xác định 1 trong những phương hướng xây dựng CNXH ở Việt Nam hiện nay là:",
+        "options": [
+            "Tập trung phát triển nông nghiệp, hạn chế công nghiệp hóa.",
+            "Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước gắn với phát triển kinh tế tri thức, bảo vệ tài nguyên thiên nhiên, môi trường.",
+            "Ưu tiên phát triển công nghiệp nặng, bỏ qua nông nghiệp.",
+            "Chỉ tập trung phát triển dịch vụ và du lịch."
+        ],
+        "answer": "Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước gắn với phát triển kinh tế tri thức, bảo vệ tài nguyên thiên nhiên, môi trường."
+    },
+    {
+        "id": 89,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đảng ta xây dựng phương hướng phát triển nền kinh tế trong xây dựng CNXH VN hiện nay là:",
+        "options": [
+            "Phát triển nền kinh tế kế hoạch hóa tập trung quan liêu bao cấp.",
+            "Phát triển nền kinh tế thị trường tự do cạnh tranh.",
+            "Phát triển nền kinh tế thị trường định hướng XHCN.",
+            "Phát triển nền kinh tế tự nhiên, tự cấp, tự túc."
+        ],
+        "answer": "Phát triển nền kinh tế thị trường định hướng XHCN."
+    },
+    {
+        "id": 90,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Qua 35 năm tiến hành công cuộc đổi mới, 30 năm thực hiện cương lĩnh đất nước trong thời kì quá độ lên CNXH, Đại hội XIII Đảng khẳng định:",
+        "options": [
+            "Nước ta đã hoàn thành xuất sắc thời kỳ quá độ lên CNXH.",
+            "Lí luận về đường lối đổi mới về CNXH và con đường đi lên CNXH của nước ta ngày càng được hoàn thiện và từng bước hiện thực hóa.",
+            "Đã giải quyết triệt để mọi mâu thuẫn trong xã hội.",
+            "Mô hình kinh tế kế hoạch hóa tập trung là hoàn toàn đúng đắn."
+        ],
+        "answer": "Lí luận về đường lối đổi mới về CNXH và con đường đi lên CNXH của nước ta ngày càng được hoàn thiện và từng bước hiện thực hóa."
+    },
+    {
+        "id": 91,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đại hội XIII của Đảng đánh giá thành tựu của 35 năm tiến hành đổi mới, 30 năm thực hiện cương lĩnh đất nước trong thời kì quá độ lên CNXH là:",
+        "options": [
+            "Đã xây dựng thành công cơ sở vật chất - kỹ thuật của CNXH.",
+            "Đã đưa nước ta trở thành nước phát triển, thu nhập cao.",
+            "Là chúng ta đã đạt được những thành tựu to lớn có ý nghĩa lịch sử, phát triển mạnh mẽ, toàn diện hơn so với những năm trước đổi mới.",
+            "Cơ bản đã hoàn thành sự nghiệp công nghiệp hóa, hiện đại hóa."
+        ],
+        "answer": "Là chúng ta đã đạt được những thành tựu to lớn có ý nghĩa lịch sử, phát triển mạnh mẽ, toàn diện hơn so với những năm trước đổi mới."
+    },
+    {
+        "id": 92,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Khẳng định: “Đất nước ta chưa bao giờ đạt được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như ngày nay” được thể hiện trong văn kiện Đại hội lần thứ mấy của Đảng ta?",
+        "options": [
+            "Đại hội X",
+            "Đại hội XI",
+            "Đại hội XII",
+            "Đại hội XIII"
+        ],
+        "answer": "Đại hội XIII"
+    },
+    {
+        "id": 93,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đại hội XIII của Đảng xác định mục tiêu của đất nước đến năm 2025 là:",
+        "options": [
+            "Là nước phát triển, thu nhập cao.",
+            "Trở thành nước công nghiệp theo hướng hiện đại, thu nhập trung bình cao.",
+            "Là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức trung bình thấp.",
+            "Cơ bản trở thành nước công nghiệp theo hướng hiện đại."
+        ],
+        "answer": "Là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức trung bình thấp."
+    },
+    {
+        "id": 94,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đại hội XIII của Đảng xác định mục tiêu của đất nước đến năm 2030 là:",
+        "options": [
+            "Vượt qua mức trung bình thấp.",
+            "Là nước đang phát triển, có công nghiệp hiện đại, thu nhập cao.",
+            "Là nước phát triển, thu nhập cao.",
+            "Là nước phát triển, thu nhập trung bình cao."
+        ],
+        "answer": "Là nước đang phát triển, có công nghiệp hiện đại, thu nhập cao."
+    },
+    {
+        "id": 95,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đại hội XIII của Đảng xác định mục tiêu của đất nước đến năm 2045 là:",
+        "options": [
+            "Là nước đang phát triển, có công nghiệp hiện đại, thu nhập cao.",
+            "Trở thành nước phát triển, thu nhập cao.",
+            "Hoàn thành cơ bản sự nghiệp công nghiệp hóa.",
+            "Là nước công nghiệp phát triển, thu nhập trung bình cao."
+        ],
+        "answer": "Trở thành nước phát triển, thu nhập cao."
+    },
+    {
+        "id": 96,
+        "chapter": 3,
+        "chapterTitle": "Chương 3: Chủ nghĩa Xã hội và thời kỳ quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đại hội XIII của Đảng xây dựng những định hướng phát triển đất nước giai đoạn 2021-2030 gồm:",
+        "options": [
+            "8 định hướng",
+            "10 định hướng",
+            "11 định hướng",
+            "12 định hướng"
+        ],
+        "answer": "12 định hướng"
+    },
+    {
+        "id": 97,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Dân chủ có nghĩa chung nhất là:",
+        "options": [
+            "Quyền tự do tuyệt đối của mỗi cá nhân.",
+            "Quyền lực của nhân dân hay quyền lực thuộc về nhân dân.",
+            "Sự quản lý của nhà nước đối với xã hội.",
+            "Quyền bầu cử và ứng cử của công dân."
+        ],
+        "answer": "Quyền lực của nhân dân hay quyền lực thuộc về nhân dân."
+    },
+    {
+        "id": 98,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Dân chủ là 1 giá trị XH phản ánh những quyền.....(i).....của con người là một hình thức tổ chức nhà nước của.......(ii).....có quá trình ra đời, phát triển cùng với quá trình phát triển của lịch sử XH loài người:",
+        "options": [
+            "i - cơ bản, ii - giai cấp cầm quyền.",
+            "i - tất yếu, ii - giai cấp thống trị.",
+            "i - chính đáng, ii - nhân dân.",
+            "i - tối cao, ii - giai cấp tiên phong."
+        ],
+        "answer": "i - cơ bản, ii - giai cấp cầm quyền."
+    },
+    {
+        "id": 99,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Khái niệm dân chủ xuất hiện sớm nhất trong lịch sử trong thời kì nào?",
+        "options": [
+            "Công xã nguyên thủy",
+            "Chiếm hữu nô lệ",
+            "Phong kiến",
+            "Tư bản chủ nghĩa"
+        ],
+        "answer": "Chiếm hữu nô lệ"
+    },
+    {
+        "id": 100,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Các chế độ dân chủ xuất hiện trong lịch sử nhân loại là:",
+        "options": [
+            "DC nguyên thủy, DC phong kiến, DC tư sản.",
+            "DC chủ nô, DC phong kiến, DC XHCN.",
+            "DC chủ nô, DC tư sản, DC XHCN.",
+            "DC nguyên thủy, DC chủ nô, DC XHCN."
+        ],
+        "answer": "DC chủ nô, DC tư sản, DC XHCN."
+    },
+    {
+        "id": 101,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Dân chủ XHCN (DC XHCN) ra đời từ khi nào?",
+        "options": [
+            "Sau khi Công xã Pari ra đời (1871).",
+            "Sau thắng lợi Cách mạng tháng 10 Nga 1917.",
+            "Sau Chiến tranh thế giới thứ hai (1945).",
+            "Sau khi Tuyên ngôn của Đảng Cộng sản ra đời (1848)."
+        ],
+        "answer": "Sau thắng lợi Cách mạng tháng 10 Nga 1917."
+    },
+    {
+        "id": 102,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Nền dân chủ XHCN khác với các nền dân chủ đã có trong lịch sử ở điểm cơ bản nào?",
+        "options": [
+            "Nền DC XHCN là nền dân chủ của mọi giai cấp trong xã hội.",
+            "Nền DC XHCN là nền dân chủ của đại đa số nhân dân lao động.",
+            "Nền DC XHCN là nền dân chủ tuyệt đối, không có tính giai cấp.",
+            "Nền DC XHCN là nền dân chủ phi nhà nước."
+        ],
+        "answer": "Nền DC XHCN là nền dân chủ của đại đa số nhân dân lao động."
+    },
+    {
+        "id": 103,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "V.I. Lênin nhấn mạnh rằng: “Chế độ DCVS so với bất kì chế độ DCTS nào cũng đều dân chủ hơn.....(i).....”",
+        "options": [
+            "i. rất nhiều lần",
+            "i. vạn lần",
+            "i. gấp triệu lần",
+            "i. ngàn lần"
+        ],
+        "answer": "i. gấp triệu lần"
+    },
+    {
+        "id": 104,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Điền vào chỗ trống: “DC XHCN là nền DC cao hơn về chất so với nền dân chủ có trong lịch sử nhân loại, là nền dân chủ mà ở đó mọi....(i).....thuộc về nhân dân, dân là chủ, và dân làm chủ, DC và pháp luật nằm trong sự thống nhất biện chứng được thực hiện bằng nhà nước pháp quyền XHCN đặt dưới sự lãnh đạo của........(ii).....”",
+        "options": [
+            "i. tài sản / ii. giai cấp công nhân",
+            "i. quyền lực / ii. Đảng Cộng Sản",
+            "i. lợi ích / ii. Mặt trận Tổ quốc",
+            "i. sức mạnh / ii. liên minh công nông"
+        ],
+        "answer": "i. quyền lực / ii. Đảng Cộng Sản"
+    },
+    {
+        "id": 105,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Bản chất chính trị của nền DC XHCN là:",
+        "options": [
+            "Sự lãnh đạo tuyệt đối của mọi giai cấp trong xã hội.",
+            "Quyền lực nhà nước được chia đều cho các tổ chức chính trị - xã hội.",
+            "Sự lãnh đạo chính trị của giai cấp công nhân thông qua ĐCS đối với toàn XH nhằm thực hiện quyền lực của nhân dân.",
+            "Sự quản lý trực tiếp của nhân dân đối với mọi hoạt động của Nhà nước."
+        ],
+        "answer": "Sự lãnh đạo chính trị của giai cấp công nhân thông qua ĐCS đối với toàn XH nhằm thực hiện quyền lực của nhân dân."
+    },
+    {
+        "id": 106,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Bản chất kinh tế của nền DC XHCN là:",
+        "options": [
+            "Dựa trên chế độ sở hữu tư nhân về tư liệu sản xuất.",
+            "Dựa trên nền kinh tế thị trường tự do cạnh tranh hoàn hảo.",
+            "Dựa trên chế độ sở hữu XH về những tư liệu sản xuất chủ yếu.",
+            "Tồn tại song song và ngang bằng giữa sở hữu công và tư."
+        ],
+        "answer": "Dựa trên chế độ sở hữu XH về những tư liệu sản xuất chủ yếu."
+    },
+    {
+        "id": 107,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Bản chất Tư tưởng, VH-XH của nền DC XHCN là:",
+        "options": [
+            "Lấy hệ tư tưởng của giai cấp tư sản làm chủ đạo.",
+            "Lấy hệ tư tưởng Mác - Lênin làm chủ đạo đối với mọi hình thái ý thức XH khác trong XH mới.",
+            "Kế thừa nguyên vẹn nền văn hóa phong kiến truyền thống.",
+            "Xóa bỏ hoàn toàn các tôn giáo, tín ngưỡng."
+        ],
+        "answer": "Lấy hệ tư tưởng Mác - Lênin làm chủ đạo đối với mọi hình thái ý thức XH khác trong XH mới."
+    },
+    {
+        "id": 108,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Dân chủ XHCN ở Việt Nam ra đời từ khi nào?",
+        "options": [
+            "Sau khi Đảng Cộng sản Việt Nam ra đời (1930).",
+            "Sau thắng lợi Cách mạng tháng 8 (1945).",
+            "Sau chiến thắng Điện Biên Phủ (1954).",
+            "Sau Đại thắng mùa xuân (1975)."
+        ],
+        "answer": "Sau thắng lợi Cách mạng tháng 8 (1945)."
+    },
+    {
+        "id": 109,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Bàn về việc làm chủ của nhân dân trên lĩnh vực chính trị HCM chỉ rõ: “Trong chế độ DCXHCN thì bao nhiêu....(i)....đều là của dân, bao nhiêu.....(ii).....đều ở nơi dân, bao nhiêu...(iii).....đều là vì dân”",
+        "options": [
+            "i. của cải / ii. quyền lực / iii. thành tựu",
+            "i. lợi ích / ii. trách nhiệm / iii. nghĩa vụ",
+            "i. quyền hành / ii. lực lượng / iii. công việc",
+            "i. quyền lực / ii. sức mạnh / iii. lợi ích"
+        ],
+        "answer": "i. quyền lực / ii. sức mạnh / iii. lợi ích"
+    },
+    {
+        "id": 110,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "DC XHCN ở Việt Nam được thực hiện dưới hình thức nào?",
+        "options": [
+            "Chủ yếu thông qua bầu cử.",
+            "Thông qua hệ thống Mặt trận Tổ quốc.",
+            "Dân chủ trực tiếp và dân chủ đại diện.",
+            "Dân chủ gián tiếp và dân chủ đa nguyên."
+        ],
+        "answer": "Dân chủ trực tiếp và dân chủ đại diện."
+    },
+    {
+        "id": 111,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Đại hội XIII của Đảng xác định phương châm: “Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân.....(i)...” đồng thời xác định rõ hơn vai trò: “Đảng lãnh đạo, nhà nước quản lí, MTTQ và các tổ chức chính trị- XH làm.....(ii).....”",
+        "options": [
+            "i. tham gia / ii. chủ đạo",
+            "i. đóng góp / ii. đại diện",
+            "i. thụ hưởng / ii. nòng cốt",
+            "i. quản lý / ii. nền tảng"
+        ],
+        "answer": "i. thụ hưởng / ii. nòng cốt"
+    },
+    {
+        "id": 112,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Đại hội XIII của Đảng đã nêu rõ: “Xử lí kịp thời, nghiêm minh những tổ chức, cá nhân lợi dụng dân chủ gây rối nội bộ, làm mất ổn định CT-XH hoặc vi phạm dân chủ làm thương hại đến.......(i).......”",
+        "options": [
+            "i. sự lãnh đạo của Đảng",
+            "i. trật tự xã hội",
+            "i. an ninh quốc gia",
+            "i. quyền làm chủ"
+        ],
+        "answer": "i. quyền làm chủ"
+    },
+    {
+        "id": 113,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Khái niệm nhà nước xuất hiện sớm nhất vào thời kì nào?",
+        "options": [
+            "Cộng sản nguyên thủy.",
+            "Chiếm hữu nô lệ.",
+            "Phong kiến.",
+            "Tư bản chủ nghĩa."
+        ],
+        "answer": "Chiếm hữu nô lệ."
+    },
+    {
+        "id": 114,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Các kiểu nhà nước trong lịch sử là:",
+        "options": [
+            "3 kiểu (Chủ nô, Phong kiến, Tư sản).",
+            "3 kiểu (Phong kiến, Tư sản, XHCN).",
+            "4 kiểu (Chủ nô - Phong kiến - Tư sản - XHCN).",
+            "5 kiểu (Nguyên thủy - Chủ nô - Phong kiến - Tư sản - XHCN)."
+        ],
+        "answer": "4 kiểu (Chủ nô - Phong kiến - Tư sản - XHCN)."
+    },
+    {
+        "id": 115,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Điền vào chỗ trống: \"Nhà nước XHCN là 1 kiểu nhà nước mà ở đó, sự thống nhất chính trị thuộc về....(i)...do CMXHCN sản sinh ra và có sứ mệnh xây dựng thành công XHCN đưa......(ii).......lên địa vị làm chủ trên tất cả các mặt của đời sống XH trong 1 XH phát triển cao – XH XHCN\"",
+        "options": [
+            "i. Đảng Cộng sản / ii. công nhân",
+            "i. GCCN / ii. nhân dân lao động",
+            "i. Liên minh công nông / ii. quần chúng",
+            "i. Đa số nhân dân / ii. người lao động"
+        ],
+        "answer": "i. GCCN / ii. nhân dân lao động"
+    },
+    {
+        "id": 116,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Nhà nước XHCN mang bản chất chính trị của giai cấp nào?",
+        "options": [
+            "Giai cấp tư sản.",
+            "Giai cấp nông dân.",
+            "GCCN, GC có lợi ích phù hợp với lợi ích chung của nhân dân lao động.",
+            "Tầng lớp trí thức."
+        ],
+        "answer": "GCCN, GC có lợi ích phù hợp với lợi ích chung của nhân dân lao động."
+    },
+    {
+        "id": 117,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Nhà nước bản chất XHCN dựa trên sự quy định của yếu tố nào?",
+        "options": [
+            "Chế độ chính trị nhất nguyên.",
+            "Trình độ dân trí cao.",
+            "Chế độ sở hữu XHCN về TLSX.",
+            "Sự phát triển mạnh mẽ của khoa học công nghệ."
+        ],
+        "answer": "Chế độ sở hữu XHCN về TLSX."
+    },
+    {
+        "id": 118,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Bản chất VH-XH của nhà nước XHCN dựa trên:",
+        "options": [
+            "Những giá trị truyền thống của dân tộc và tư tưởng tôn giáo.",
+            "Nền tảng tinh thần và lí luận của CN Mác-Lênin và những giá trị văn hóa của nhân loại.",
+            "Sự du nhập hoàn toàn các giá trị văn hóa phương Tây.",
+            "Nền văn hóa vô sản thuần túy, loại bỏ mọi giá trị trong quá khứ."
+        ],
+        "answer": "Nền tảng tinh thần và lí luận của CN Mác-Lênin và những giá trị văn hóa của nhân loại."
+    },
+    {
+        "id": 119,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Điền vào chỗ trống: \"Nhà nước pháp quyền XHCN được hiểu là nhà nước mà ở đó tất cả mọi.....(i)......đều được giáo dục pháp luật và hiểu biết pháp luật, tuân thủ pháp luật, pháp luật phải bảo đảm tính......(ii).......trong hoạt động của các cơ quan nhà nước, phải có sự phân công, phối hợp kiểm soát lẫn nhau, tất cả vì mục tiêu.......(iii).......\"",
+        "options": [
+            "i. người dân / ii. răn đe / iii. quản lý xã hội",
+            "i. công dân / ii. nghiêm minh / iii. phục vụ nhân dân",
+            "i. cán bộ / ii. công bằng / iii. phát triển kinh tế",
+            "i. tổ chức / ii. minh bạch / iii. xây dựng CNXH"
+        ],
+        "answer": "i. công dân / ii. nghiêm minh / iii. phục vụ nhân dân"
+    },
+    {
+        "id": 120,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Hệ thống chính trị XHCN ở VN hiện nay bao gồm:",
+        "options": [
+            "Đảng Cộng sản Việt Nam và Nhà nước pháp quyền XHCN.",
+            "Quốc hội, Chính phủ và Tòa án nhân dân.",
+            "ĐCSVN, Nhà nước XHCN, MTTQ và các tổ chức CT-XH.",
+            "Nhà nước, doanh nghiệp, và các tổ chức phi chính phủ."
+        ],
+        "answer": "ĐCSVN, Nhà nước XHCN, MTTQ và các tổ chức CT-XH."
+    },
+    {
+        "id": 121,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Trong quá trình xây dựng và từng bước hoàn thiện nhà nước XHCN VN đối với sự lãnh đạo của ĐCS cho đến nay nhà nước ta đã ban hành mấy bản hiến pháp?",
+        "options": [
+            "4 bản hiến pháp.",
+            "5 bản hiến pháp (1946, 1959, 1980, 1992, 2013).",
+            "6 bản hiến pháp.",
+            "3 bản hiến pháp."
+        ],
+        "answer": "5 bản hiến pháp (1946, 1959, 1980, 1992, 2013)."
+    },
+    {
+        "id": 122,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Đại hội lần thứ XIII của Đảng nhấn mạnh: “Quyền lực của nhà nước là....(i)....có sự phân công rành mạch, phối hợp chặt chẽ và......(ii).....kiểm soát quyền lực nhà nước”",
+        "options": [
+            "i. tối cao / ii. đẩy mạnh",
+            "i. độc lập / ii. tăng cường",
+            "i. thống nhất / ii. tăng cường",
+            "i. tuyệt đối / ii. thực hiện"
+        ],
+        "answer": "i. thống nhất / ii. tăng cường"
+    },
+    {
+        "id": 123,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Nhà nước pháp quyền XHCN có mấy đặc điểm?",
+        "options": [
+            "4 đặc điểm",
+            "5 đặc điểm",
+            "6 đặc điểm",
+            "7 đặc điểm"
+        ],
+        "answer": "6 đặc điểm"
+    },
+    {
+        "id": 124,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Đại hội XIII của Đảng nêu rõ: “Xây dựng và hoàn thiện nhà nước pháp quyền XHCN trong sạch, vững mạnh, tinh gọn, hoạt động hiệu lực hiệu quả vì....(i)....và vì sự phát triển đất nước, tiếp tục....(ii).....đấu tranh phòng chống tham nhũng tiêu cực lãng phí quan liêu, tội phạm và tệ nạn XH”",
+        "options": [
+            "i. mục tiêu XHCN / ii. kiên quyết",
+            "i. nhân dân phục vụ / ii. đẩy mạnh",
+            "i. quyền lợi giai cấp / ii. tăng cường",
+            "i. chế độ mới / ii. tập trung"
+        ],
+        "answer": "i. nhân dân phục vụ / ii. đẩy mạnh"
+    },
+    {
+        "id": 125,
+        "chapter": 4,
+        "chapterTitle": "Chương 4: Dân chủ Xã hội Chủ nghĩa và Nhà nước Xã hội Chủ nghĩa",
+        "question": "Xây dựng và hoàn thiện nhà nước pháp quyền XHCN VN được coi là nhiệm vụ.....(i)......và là 1 trong 3 đột phá chiến lược của đại hội XIII:",
+        "options": [
+            "i. cấp bách",
+            "i. trọng tâm",
+            "i. then chốt",
+            "i. cơ bản"
+        ],
+        "answer": "i. trọng tâm"
+    },
+    {
+        "id": 126,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Cơ cấu XH là:",
+        "options": [
+            "Tập hợp những cá nhân có cùng sở thích, nghề nghiệp.",
+            "Cộng đồng người cùng toàn bộ những mối quan hệ XH do sự tác động lẫn nhau của các cộng đồng ấy tạo nên.",
+            "Sự phân chia xã hội thành người giàu và người nghèo.",
+            "Mối quan hệ giữa các dân tộc trong một quốc gia."
+        ],
+        "answer": "Cộng đồng người cùng toàn bộ những mối quan hệ XH do sự tác động lẫn nhau của các cộng đồng ấy tạo nên."
+    },
+    {
+        "id": 127,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Cơ cấu XH giai cấp là:",
+        "options": [
+            "Mối quan hệ giữa lực lượng sản xuất và quan hệ sản xuất.",
+            "Sự phân biệt giữa người lao động trí óc và lao động chân tay.",
+            "Hệ thống các giai cấp tầng lớp XH tồn tại khách quan trong 1 chế độ XH nhất định được thực hiện thông qua các mối quan hệ về sở hữu TLSX, về tổ chức quản lí quá trình sản xuất về địa vị CT-XH của các giai cấp, tầng lớp xã hội đó.",
+            "Tập hợp các đảng phái chính trị đại diện cho các giai tầng trong xã hội."
+        ],
+        "answer": "Hệ thống các giai cấp tầng lớp XH tồn tại khách quan trong 1 chế độ XH nhất định được thực hiện thông qua các mối quan hệ về sở hữu TLSX, về tổ chức quản lí quá trình sản xuất về địa vị CT-XH của các giai cấp, tầng lớp xã hội đó."
+    },
+    {
+        "id": 128,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Trong các loại cơ cấu xã hội sau đây, cơ cấu xã hội nào giữ vị trí quan trọng hàng đầu, chi phối các loại hình CCXH khác?",
+        "options": [
+            "CCXH dân số.",
+            "CCXH dân tộc.",
+            "CCXH giai cấp.",
+            "CCXH nghề nghiệp."
+        ],
+        "answer": "CCXH giai cấp."
+    },
+    {
+        "id": 129,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "CNXHKH nghiên cứu loại hình CCXH nào?",
+        "options": [
+            "CCXH dân số.",
+            "CCXH tôn giáo.",
+            "CCXH giai cấp.",
+            "CCXH lãnh thổ."
+        ],
+        "answer": "CCXH giai cấp."
+    },
+    {
+        "id": 130,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Sự biến đổi CCXH giai cấp được quyết định bởi:",
+        "options": [
+            "Sự biến đổi cơ cấu kinh tế.",
+            "Sự phát triển của văn hóa, giáo dục.",
+            "Chính sách dân số của Nhà nước.",
+            "Mức độ dân chủ hóa đời sống xã hội."
+        ],
+        "answer": "Sự biến đổi cơ cấu kinh tế."
+    },
+    {
+        "id": 131,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Sự đa dạng và phức tạp của CCXH giai cấp trong TKQĐ lên CNXH được quy định bởi:",
+        "options": [
+            "Sự hội nhập kinh tế quốc tế sâu rộng.",
+            "Sự phát triển không đồng đều giữa các vùng miền.",
+            "Sự đa dạng và phức tạp của cơ cấu kinh tế trong TKQĐ lên CNXH.",
+            "Trình độ nhận thức của các giai cấp, tầng lớp khác nhau."
+        ],
+        "answer": "Sự đa dạng và phức tạp của cơ cấu kinh tế trong TKQĐ lên CNXH."
+    },
+    {
+        "id": 132,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "CCXH giai cấp ở nước ta hiện nay bao gồm:",
+        "options": [
+            "Công nhân, nông dân, trí thức và tiểu thương.",
+            "Công nhân, nông dân, tiểu tư sản và tư sản dân tộc.",
+            "GCCN, GCND, Đội ngũ trí thức và Đội ngũ doanh nhân.",
+            "GCCN, giai cấp nông dân và đội ngũ thanh niên."
+        ],
+        "answer": "GCCN, GCND, Đội ngũ trí thức và Đội ngũ doanh nhân."
+    },
+    {
+        "id": 133,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Điền vào chỗ trống: “GCCN có vai trò quan trọng đặc biệt, là giai cấp ____ thông qua đội tiền phong là ĐCS VN đại diện cho PTSX tiên tiến, giữ vị trí tiên phong trong sự nghiệp xây dựng CNXH là ____ trong sự nghiệp CNH-HĐH và là ____ trong liên minh GCCN với GCND và đội ngũ trí thức”",
+        "options": [
+            "cầm quyền / đi tiên phong / nền tảng",
+            "chủ đạo / mũi nhọn / trung tâm",
+            "lãnh đạo / lực lượng đi đầu / nòng cốt",
+            "tiên phong / chủ chốt / cơ sở"
+        ],
+        "answer": "lãnh đạo / lực lượng đi đầu / nòng cốt"
+    },
+    {
+        "id": 134,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Điền vào chỗ trống: “GCND cùng với nông nghiệp nông thôn có ____ trong sự nghiệp CNH-HĐH nông nghiệp nông thôn gắn với xây dựng ____ góp phần xây dựng bảo vệ tổ quốc, là cơ sở và ____ để phát triển KT-XH bền vững”",
+        "options": [
+            "vai trò to lớn / đời sống mới / nền tảng",
+            "vị trí chiến lược / nông thôn mới / lực lượng quan trọng",
+            "ý nghĩa quyết định / văn hóa mới / động lực chính",
+            "vị thế quan trọng / khu dân cư mới / tiềm năng lớn"
+        ],
+        "answer": "vị trí chiến lược / nông thôn mới / lực lượng quan trọng"
+    },
+    {
+        "id": 135,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Điền vào chỗ trống: “Đội ngũ trí thức là LLLĐ ____ đặc biệt quan trọng trong tiến trình đẩy mạnh CNH-HĐH đất nước và hội nhập quốc tế, xây dựng ____ phát triển nền văn hóa VN tiên tiến đậm đà bản sắc dân tộc là một ____ trong khối liên minh”",
+        "options": [
+            "trí óc / chủ nghĩa xã hội / bộ phận then chốt",
+            "sáng tạo / kinh tế tri thức / lực lượng",
+            "kĩ thuật cao / nền kinh tế số / trụ cột",
+            "chuyên môn / văn hóa mới / thành viên"
+        ],
+        "answer": "sáng tạo / kinh tế tri thức / lực lượng"
+    },
+    {
+        "id": 136,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Điền vào chỗ trống: “Đội ngũ doanh nhân VN phát triển nhanh cả về ____ với vai trò không ngừng tăng lên, đây là tầng lớp XH đặc biệt được Đảng ta chủ trương xây dựng thành 1 ____ vững mạnh”",
+        "options": [
+            "Số lượng và quy mô / đội ngũ",
+            "Chất lượng và năng lực / tập đoàn",
+            "Tài sản và tầm ảnh hưởng / giai cấp",
+            "Trình độ và bản lĩnh / lực lượng"
+        ],
+        "answer": "Số lượng và quy mô / đội ngũ"
+    },
+    {
+        "id": 137,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Luận điểm: “CMVS phải là bài đồng ca của cả 2 GCCN và ND đặc biệt ở những quốc gia nông dân nếu không có được bài đồng ca đó thì bài ca của GCCN sẽ trở thành bài ca ai điếu” là của ai?",
+        "options": [
+            "V.I. Lênin",
+            "Hồ Chí Minh",
+            "Mác và Ănghen",
+            "J. Stalin"
+        ],
+        "answer": "Mác và Ănghen"
+    },
+    {
+        "id": 138,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "V.I. Lênin khẳng định: “Nếu không liên minh với nông dân thì không thể có được chính quyền của ____ không thể nghĩ được đến việc ____ chính quyền đó”",
+        "options": [
+            "nhân dân / củng cố",
+            "giai cấp vô sản / giành lấy",
+            "những người lao động / bảo vệ",
+            "GCVS / duy trì"
+        ],
+        "answer": "GCVS / duy trì"
+    },
+    {
+        "id": 139,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "V.I. Lênin chỉ rõ: “Chuyên chính vô sản là hình thức đặc biệt của ____ giữa GCVS đội tiên phong của những người lao động với đông đảo tầng lớp XH không phải vô sản”",
+        "options": [
+            "sự hợp tác",
+            "khối đại đoàn kết",
+            "liên minh giai cấp",
+            "sự thống nhất"
+        ],
+        "answer": "liên minh giai cấp"
+    },
+    {
+        "id": 140,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Trong thời kì quá độ lên CNXH, GCCN, GCND và các tầng lớp lao động khác vừa là lực lượng sản xuất cơ bản vừa là:",
+        "options": [
+            "Cơ sở chính trị - xã hội to lớn.",
+            "Chủ thể duy nhất của mọi quyền lực.",
+            "Lực lượng quản lý nhà nước trực tiếp.",
+            "Đối tượng bóc lột của giai cấp tư sản."
+        ],
+        "answer": "Cơ sở chính trị - xã hội to lớn."
+    },
+    {
+        "id": 141,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Liên minh GCCN với GCND và các tầng lớp lao động xã hội khác do yếu tố nào quyết định?",
+        "options": [
+            "Ý muốn chủ quan của Đảng Cộng sản.",
+            "Cùng chịu sự áp bức của chế độ cũ.",
+            "Có những lợi ích cơ bản thống nhất với nhau.",
+            "Cùng sinh sống trên một lãnh thổ."
+        ],
+        "answer": "Có những lợi ích cơ bản thống nhất với nhau."
+    },
+    {
+        "id": 142,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Nội dung liên minh nào quyết định nhất, là cơ sở vật chất kĩ thuật của Liên minh GCCN với GCND và ĐNTT trong TKQĐ lên CNXH ở VN?",
+        "options": [
+            "Nội dung chính trị.",
+            "Nội dung kinh tế.",
+            "Nội dung văn hóa - xã hội.",
+            "Nội dung quốc phòng - an ninh."
+        ],
+        "answer": "Nội dung kinh tế."
+    },
+    {
+        "id": 143,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Mục đích của liên minh chính trị giữa GCCN với GCND và ĐNTT trong TKQĐ lên CNXH ở VN là nhằm:",
+        "options": [
+            "Giành lại chính quyền từ tay giai cấp tư sản.",
+            "Xóa bỏ hoàn toàn chế độ tư hữu.",
+            "Phát huy sức mạnh đại đoàn kết toàn dân tộc.",
+            "Nhất thể hóa các giai cấp thành một tầng lớp duy nhất."
+        ],
+        "answer": "Phát huy sức mạnh đại đoàn kết toàn dân tộc."
+    },
+    {
+        "id": 144,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Mục đích của liên minh VH-XH giữa GCCN với GCND và ĐNTT trong TKQĐ lên CNXH ở VN là nhằm:",
+        "options": [
+            "Nâng cao đời sống vật chất cho nhân dân.",
+            "Xây dựng nền văn hóa VN tiên tiến, đậm đà bản sắc dân tộc và tiếp thu tinh hoa văn hóa nhân loại.",
+            "Đảm bảo an ninh trật tự xã hội.",
+            "Thúc đẩy sản xuất công nghiệp và nông nghiệp."
+        ],
+        "answer": "Xây dựng nền văn hóa VN tiên tiến, đậm đà bản sắc dân tộc và tiếp thu tinh hoa văn hóa nhân loại."
+    },
+    {
+        "id": 145,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Trong Liên minh GCCN với GCND và ĐNTT ở nước ta hiện nay, giai cấp nào giữ vai trò lãnh đạo?",
+        "options": [
+            "Đội ngũ trí thức.",
+            "Giai cấp nông dân.",
+            "Giai cấp công nhân.",
+            "Đội ngũ doanh nhân."
+        ],
+        "answer": "Giai cấp công nhân."
+    },
+    {
+        "id": 146,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Trong TKQĐ lên CNXH ở nước ta hiện nay vẫn là:",
+        "options": [
+            "Giai cấp nông dân là lực lượng nòng cốt trong quản lý kinh tế.",
+            "Đội ngũ trí thức lãnh đạo toàn xã hội.",
+            "GC (Giai cấp công nhân) lãnh đạo thông qua đội tiền phong là ĐCS đối với toàn XH.",
+            "Đa nguyên, đa đảng trong lãnh đạo xã hội."
+        ],
+        "answer": "GC (Giai cấp công nhân) lãnh đạo thông qua đội tiền phong là ĐCS đối với toàn XH."
+    },
+    {
+        "id": 147,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Trong TKQĐ lên CNXH, Đội ngũ trí thức (ĐNTT) có vị trí, vai trò như thế nào?",
+        "options": [
+            "Là lực lượng trực tiếp sản xuất ra của cải vật chất.",
+            "Là lực lượng lao động sáng tạo, đặc biệt quan trọng.",
+            "Là lực lượng quản lý nhà nước nòng cốt.",
+            "Là giai cấp tiên phong trong mọi phong trào."
+        ],
+        "answer": "Là lực lượng lao động sáng tạo, đặc biệt quan trọng."
+    },
+    {
+        "id": 148,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Trong TKQĐ lên CNXH, Đội ngũ thanh niên (ĐNTN) có vị trí, vai trò như thế nào?",
+        "options": [
+            "Là lực lượng dự bị của giai cấp công nhân và nông dân.",
+            "Là những người trực tiếp nắm giữ quyền lực chính trị.",
+            "Rường cột của nước nhà, chủ nhân tương lai của đất nước, là lực lượng xung kích trong xây dựng và bảo vệ Tổ quốc (BVTQ).",
+            "Là tầng lớp đóng vai trò quyết định trong việc phát triển kinh tế tư nhân."
+        ],
+        "answer": "Rường cột của nước nhà, chủ nhân tương lai của đất nước, là lực lượng xung kích trong xây dựng và bảo vệ Tổ quốc (BVTQ)."
+    },
+    {
+        "id": 149,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Sự biến đổi cơ cấu xã hội - giai cấp (XHGC) trong TKQĐ lên CNXH ở nước ta mang tính:",
+        "options": [
+            "Tự phát và không thể kiểm soát.",
+            "Quy luật phổ biến và đặc thù của XH VN.",
+            "Ổn định tuyệt đối, ít có sự thay đổi.",
+            "Đồng nhất với sự biến đổi của các nước tư bản chủ nghĩa."
+        ],
+        "answer": "Quy luật phổ biến và đặc thù của XH VN."
+    },
+    {
+        "id": 150,
+        "chapter": 5,
+        "chapterTitle": "Chương 5: Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Có mấy phương hướng xây dựng cơ cấu XHGC và tăng cường liên minh GCCN với GCND và ĐNTT trong TKQĐ lên CNXH ở VN?",
+        "options": [
+            "3 phương hướng",
+            "4 phương hướng",
+            "5 phương hướng",
+            "6 phương hướng"
+        ],
+        "answer": "5 phương hướng"
+    },
+    {
+        "id": 151,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Dân tộc là một quá trình phát triển lâu dài của xã hội loài người trải qua các hình thức cộng đồng người khác nhau từ thấp đến cao bao gồm:",
+        "options": [
+            "Bầy người nguyên thủy, thị tộc, bộ lạc, dân tộc.",
+            "Gia đình, dòng họ, làng xã, dân tộc.",
+            "Thị tộc, bộ lạc, bộ tộc, dân tộc.",
+            "Bộ lạc, liên minh bộ lạc, bộ tộc, dân tộc."
+        ],
+        "answer": "Thị tộc, bộ lạc, bộ tộc, dân tộc."
+    },
+    {
+        "id": 152,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Khái niệm nào sau đây dùng để chỉ một cộng đồng người ổn định hình thành trong lịch sử trong một lãnh thổ nhất định, có chung mối liên hệ về Kinh tế, ngôn ngữ và một nền văn hóa đó là:",
+        "options": [
+            "Khái niệm dân tộc - tộc người.",
+            "Khái niệm quốc gia đa dân tộc.",
+            "Khái niệm dân tộc – quốc gia.",
+            "Khái niệm cộng đồng văn hóa."
+        ],
+        "answer": "Khái niệm dân tộc – quốc gia."
+    },
+    {
+        "id": 153,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đặc điểm quan trọng nhất của dân tộc quốc gia là:",
+        "options": [
+            "Có chung một ngôn ngữ giao tiếp.",
+            "Có chung phương thức sinh hoạt kinh tế.",
+            "Có chung một nền văn hóa đậm đà bản sắc.",
+            "Có chung một lãnh thổ ổn định."
+        ],
+        "answer": "Có chung phương thức sinh hoạt kinh tế."
+    },
+    {
+        "id": 154,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Sự biến đổi của cộng đồng dân tộc do yếu tố nào quyết định?",
+        "options": [
+            "Do sự giao lưu văn hóa giữa các quốc gia.",
+            "Do chiến tranh và xung đột tôn giáo.",
+            "Do biến đổi của phương thức sản xuất.",
+            "Do sự gia tăng dân số cơ học."
+        ],
+        "answer": "Do biến đổi của phương thức sản xuất."
+    },
+    {
+        "id": 155,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Ở các nước phương Tây, dân tộc được hình thành từ chế độ nào?",
+        "options": [
+            "Chế độ phong kiến.",
+            "Chế độ TBCN.",
+            "Chế độ chiếm hữu nô lệ.",
+            "Chế độ cộng sản nguyên thủy."
+        ],
+        "answer": "Chế độ TBCN."
+    },
+    {
+        "id": 156,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Ở các nước phương Đông, yếu tố nào là cơ bản nhất để hình thành dân tộc?",
+        "options": [
+            "Do sự phát triển của thương mại quốc tế.",
+            "Do yêu cầu đoàn kết chống lại thiên nhiên khắc nghiệt và chống giặc ngoại xâm.",
+            "Do sự thống nhất về ngôn ngữ và tôn giáo.",
+            "Do sự phát triển mạnh mẽ của phương thức sản xuất tư bản chủ nghĩa."
+        ],
+        "answer": "Do yêu cầu đoàn kết chống lại thiên nhiên khắc nghiệt và chống giặc ngoại xâm."
+    },
+    {
+        "id": 157,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Xu hướng khách quan của sự phát triển dân tộc là:",
+        "options": [
+            "Xóa bỏ hoàn toàn ranh giới quốc gia dân tộc.",
+            "Cô lập và đóng cửa để bảo vệ bản sắc.",
+            "Tách khỏi nhau và liên hiệp lại.",
+            "Đồng hóa các dân tộc thiểu số vào dân tộc đa số."
+        ],
+        "answer": "Tách khỏi nhau và liên hiệp lại."
+    },
+    {
+        "id": 158,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Nội dung cương lĩnh dân tộc của CN Mác Lenin là:",
+        "options": [
+            "Các dân tộc hoàn toàn độc lập, không can thiệp vào công việc nội bộ của nhau.",
+            "Các dân tộc hoàn toàn bình đẳng, được quyền tự quyết và liên hiệp công nhân tất cả các dân tộc.",
+            "Giai cấp công nhân ở nước nào thì có nghĩa vụ bảo vệ dân tộc nước đó.",
+            "Xóa bỏ ngay lập tức vấn đề dân tộc để tiến lên xây dựng chủ nghĩa xã hội thế giới."
+        ],
+        "answer": "Các dân tộc hoàn toàn bình đẳng, được quyền tự quyết và liên hiệp công nhân tất cả các dân tộc."
+    },
+    {
+        "id": 159,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Quyền bình đẳng giữa các dân tộc là:",
+        "options": [
+            "Quyền được ưu tiên trong phát triển kinh tế.",
+            "Là quyền thiêng liêng giữa các dân tộc.",
+            "Quyền được chia sẻ tài nguyên thiên nhiên.",
+            "Quyền được biểu quyết tại Liên hợp quốc."
+        ],
+        "answer": "Là quyền thiêng liêng giữa các dân tộc."
+    },
+    {
+        "id": 160,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Quyền dân tộc tự quyết là:",
+        "options": [
+            "Quyền được tách ra thành các vùng tự trị riêng biệt.",
+            "Quyền được áp đặt văn hóa của dân tộc mình lên dân tộc khác.",
+            "Là quyền tự quyết định vận mệnh của dân tộc mình.",
+            "Quyền được yêu cầu quốc tế can thiệp khi có xung đột."
+        ],
+        "answer": "Là quyền tự quyết định vận mệnh của dân tộc mình."
+    },
+    {
+        "id": 161,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Trong các nội dung của quyền dân tộc tự quyết, thì nội dung nào được coi là cơ bản, tiên quyết nhất?",
+        "options": [
+            "Nội dung kinh tế.",
+            "Nội dung văn hóa.",
+            "Nội dung chính trị.",
+            "Nội dung lãnh thổ."
+        ],
+        "answer": "Nội dung chính trị."
+    },
+    {
+        "id": 162,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Cương lĩnh dân tộc của CN Mác-Lenin do ai viết?",
+        "options": [
+            "C. Mác.",
+            "Ph. Ănghen.",
+            "V.I. Lênin.",
+            "J. Stalin."
+        ],
+        "answer": "V.I. Lênin."
+    },
+    {
+        "id": 163,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Động lực để các quốc gia dân tộc tách khỏi nhau hoặc liên hiệp lại xuất phát từ:",
+        "options": [
+            "Ý chí của các nhà lãnh đạo.",
+            "Sự tương đồng về văn hóa.",
+            "Lợi ích dân tộc.",
+            "Sức mạnh quân sự."
+        ],
+        "answer": "Lợi ích dân tộc."
+    },
+    {
+        "id": 164,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Giá trị truyền thống hàng đầu của dân tộc VN là:",
+        "options": [
+            "Cần cù, chịu khó trong lao động.",
+            "Tôn sư trọng đạo.",
+            "Yêu nước, đoàn kết, chống giặc ngoại xâm.",
+            "Thương người như thể thương thân."
+        ],
+        "answer": "Yêu nước, đoàn kết, chống giặc ngoại xâm."
+    },
+    {
+        "id": 165,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Vấn đề đoàn kết dân tộc ở VN được Đảng ta khẳng định như thế nào?",
+        "options": [
+            "Là sách lược mang tính thời điểm.",
+            "Là nhiệm vụ của riêng Mặt trận Tổ quốc.",
+            "Vấn đề có vị trí chiến lược trong sự nghiệp cách mạng.",
+            "Là mục tiêu duy nhất của thời kỳ quá độ."
+        ],
+        "answer": "Vấn đề có vị trí chiến lược trong sự nghiệp cách mạng."
+    },
+    {
+        "id": 166,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Việt Nam là 1 quốc gia đa dân tộc có mấy đặc điểm?",
+        "options": [
+            "4 đặc điểm",
+            "5 đặc điểm",
+            "6 đặc điểm",
+            "7 đặc điểm"
+        ],
+        "answer": "6 đặc điểm"
+    },
+    {
+        "id": 167,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "“Các dân tộc trong cộng đồng Việt Nam bình đẳng, đoàn kết, tôn trọng, giúp nhau cùng phát triển” là đặc trưng thứ mấy của xã hội XHCN mà nhân dân ta xác định?",
+        "options": [
+            "Đặc trưng thứ 4",
+            "Đặc trưng thứ 5",
+            "Đặc trưng thứ 6",
+            "Đặc trưng thứ 7"
+        ],
+        "answer": "Đặc trưng thứ 6"
+    },
+    {
+        "id": 168,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Tại Đại hội XIII, Đảng ta xác định: “Bảo đảm các dân tộc \\_\\_\\_(i)\\_\\_\\_ cùng phát triển, nghiêm trị mọi \\_\\_\\_(ii)\\_\\_\\_ chia rẽ, phá hoại khối đại đoàn kết toàn dân tộc”:",
+        "options": [
+            "i. tự do, bình đẳng, bác ái / ii. phần tử",
+            "i. hòa thuận, gắn bó, hợp tác / ii. tổ chức",
+            "i. bình đẳng, đoàn kết, tôn trọng, giúp nhau / ii. âm mưu hành động",
+            "i. đoàn kết, tương trợ, đùm bọc / ii. cá nhân"
+        ],
+        "answer": "i. bình đẳng, đoàn kết, tôn trọng, giúp nhau / ii. âm mưu hành động"
+    },
+    {
+        "id": 169,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "“Tất cả mọi tôn giáo chẳng qua chỉ là sự phản ánh hư ảo vào trong đầu óc của con người – của những lực lượng ở bên ngoài chi phối đời sống hằng ngày của họ chỉ là sự phản ánh trong đó những lực lượng ở trần thế, đã mang hình thức những lực lượng siêu trần thế”, luận điểm này là của ai?",
+        "options": [
+            "C. Mác",
+            "Ph. Ănghen",
+            "V.I. Lênin",
+            "L. Phoiơbắc"
+        ],
+        "answer": "Ph. Ănghen"
+    },
+    {
+        "id": 170,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Theo quan điểm của CN Mác – Lênin, tôn giáo là:",
+        "options": [
+            "Một hiện tượng xã hội mang tính vĩnh hằng.",
+            "Một hình thái, ý thức xã hội phản ánh hư ảo hiện thực khách quan.",
+            "Một công cụ để giai cấp thống trị bóc lột nhân dân.",
+            "Một di sản văn hóa không thể thiếu của con người."
+        ],
+        "answer": "Một hình thái, ý thức xã hội phản ánh hư ảo hiện thực khách quan."
+    },
+    {
+        "id": 171,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Theo quan điểm của CN Mác – Lênin, tôn giáo có nguồn gốc từ đâu?",
+        "options": [
+            "Nguồn gốc tự nhiên, lịch sử, văn hóa.",
+            "Nguồn gốc sinh học, tâm lý, nhận thức.",
+            "Nguồn gốc Kinh tế - Xã hội, nhận thức, tâm lí.",
+            "Nguồn gốc lịch sử, xã hội, giai cấp."
+        ],
+        "answer": "Nguồn gốc Kinh tế - Xã hội, nhận thức, tâm lí."
+    },
+    {
+        "id": 172,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Giải quyết vấn đề tôn giáo trong TKQĐ lên CNXH theo mấy nguyên tắc?",
+        "options": [
+            "3 nguyên tắc",
+            "4 nguyên tắc",
+            "5 nguyên tắc",
+            "6 nguyên tắc"
+        ],
+        "answer": "4 nguyên tắc"
+    },
+    {
+        "id": 173,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Một trong những nguyên tắc giải quyết vấn đề tôn giáo trong TKQĐ lên CNXH là:",
+        "options": [
+            "Xóa bỏ hoàn toàn mọi tôn giáo bằng biện pháp hành chính.",
+            "Hạn chế tối đa các hoạt động tín ngưỡng.",
+            "Tôn trọng đảm bảo quyền tự do tín ngưỡng tôn giáo của nhân dân.",
+            "Phân biệt đối xử giữa người có đạo và người không có đạo."
+        ],
+        "answer": "Tôn trọng đảm bảo quyền tự do tín ngưỡng tôn giáo của nhân dân."
+    },
+    {
+        "id": 174,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Quan điểm: “Mục đích cao cả của Phật Thích ca và Chúa Giesu đều giống nhau, Thích ca và Giesu đều mong muốn mọi người có cơm ăn áo mặc, tự do, bình đẳng và thế giới đại đồng”, là của ai?",
+        "options": [
+            "C. Mác",
+            "V.I. Lênin",
+            "Hồ Chí Minh",
+            "Tôn Đức Thắng"
+        ],
+        "answer": "Hồ Chí Minh"
+    },
+    {
+        "id": 175,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "“Vì ý nghĩa sinh tồn và mục đích trong cuộc sống, loài người mới sáng tạo và phát minh ra ngôn ngữ, chữ viết, đạo đức, pháp luật, khoa học, tôn giáo, văn học, nghệ thuật, các công cụ cho sinh hoạt hằng ngày về mặc ăn ở và các phương thức sử dụng toàn bộ những sáng tạo và phát minh đó tức là văn hóa”, quan điểm này là của ai?",
+        "options": [
+            "Phạm Văn Đồng",
+            "Hồ Chí Minh",
+            "Trường Chinh",
+            "Võ Nguyên Giáp"
+        ],
+        "answer": "Hồ Chí Minh"
+    },
+    {
+        "id": 176,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Việt Nam có mấy tôn giáo lớn?",
+        "options": [
+            "4 tôn giáo",
+            "5 tôn giáo",
+            "6 tôn giáo",
+            "7 tôn giáo"
+        ],
+        "answer": "6 tôn giáo"
+    },
+    {
+        "id": 177,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Tôn giáo Việt Nam có mấy đặc điểm?",
+        "options": [
+            "3 đặc điểm",
+            "4 đặc điểm",
+            "5 đặc điểm",
+            "6 đặc điểm"
+        ],
+        "answer": "5 đặc điểm"
+    },
+    {
+        "id": 178,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Một trong những đặc điểm của tôn giáo ở Việt Nam là:",
+        "options": [
+            "Chỉ có một tôn giáo duy nhất giữ vai trò quốc đạo.",
+            "Các tôn giáo luôn xảy ra xung đột gay gắt.",
+            "Một quốc gia có nhiều tôn giáo, đa dạng, đan xen.",
+            "Tôn giáo hoàn toàn tách rời đời sống chính trị xã hội."
+        ],
+        "answer": "Một quốc gia có nhiều tôn giáo, đa dạng, đan xen."
+    },
+    {
+        "id": 179,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Khâu đột phá đầu tiên trong nhận thức tư duy lí luận của Đảng ta về vấn đề tôn giáo ở Việt Nam là:",
+        "options": [
+            "Tôn giáo là một thế lực chính trị cần phải loại bỏ.",
+            "Tín ngưỡng tôn giáo là nhu cầu tinh thần của 1 bộ phận nhân dân.",
+            "Tôn giáo là một phần của văn hóa dân tộc.",
+            "Tôn giáo cản trở sự phát triển của chủ nghĩa xã hội."
+        ],
+        "answer": "Tín ngưỡng tôn giáo là nhu cầu tinh thần của 1 bộ phận nhân dân."
+    },
+    {
+        "id": 180,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đảng ta xây dựng lực lượng làm công tác tôn giáo trong thời kì mới là trách nhiệm của:",
+        "options": [
+            "Riêng Ban Tôn giáo Chính phủ.",
+            "Mặt trận Tổ quốc Việt Nam.",
+            "Toàn bộ hệ thống chính trị do đảng lãnh đạo.",
+            "Cấp ủy đảng các cấp."
+        ],
+        "answer": "Toàn bộ hệ thống chính trị do đảng lãnh đạo."
+    },
+    {
+        "id": 181,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Theo quan điểm tôn giáo của Đảng ta hiện nay, việc theo đạo, truyền đạo cũng như mọi hoạt động tôn giáo khác đều phải:",
+        "options": [
+            "Đặt dưới sự quản lý trực tiếp của các cơ quan an ninh.",
+            "Tuân thủ hiến pháp và pháp luật.",
+            "Đăng ký thông qua chính quyền địa phương cấp xã.",
+            "Đóng góp tài chính cho ngân sách nhà nước."
+        ],
+        "answer": "Tuân thủ hiến pháp và pháp luật."
+    },
+    {
+        "id": 182,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Cốt lõi của công tác tôn giáo ở nước ta trong TKQĐ lên CNXH là:",
+        "options": [
+            "Quản lý tài sản của các tổ chức tôn giáo.",
+            "Tổ chức các lễ hội tôn giáo lớn.",
+            "Công tác vận động quần chúng.",
+            "Ngăn chặn sự xâm nhập của tôn giáo ngoại lai."
+        ],
+        "answer": "Công tác vận động quần chúng."
+    },
+    {
+        "id": 183,
+        "chapter": 6,
+        "chapterTitle": "Chương 6: Vấn đề dân tộc và tôn giáo trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đại hội XIII Đảng ta khẳng định: “Vận động đoàn kết tập hợp các tổ chức tôn giáo chức sắc tín đồ sống \\_\\_\\_(i)\\_\\_\\_ phát huy những giá trị văn hóa đạo đức tốt đẹp và nguồn lực của tôn giáo cho sự nghiệp \\_\\_\\_(ii)\\_\\_\\_ kiên quyết đấu tranh và xử lí nghiêm minh những \\_\\_\\_(iii)\\_\\_\\_ lợi dụng tôn giáo chống phá Đảng, nhà nước, chế độ XHCN...”:",
+        "options": [
+            "i. hòa bình / ii. bảo vệ Tổ quốc / iii. phần tử",
+            "i. Tốt đời đẹp đạo / ii. phát triển đất nước / iii. đối tượng",
+            "i. có ích cho xã hội / ii. công nghiệp hóa / iii. cá nhân",
+            "i. gắn bó với dân tộc / ii. xây dựng CNXH / iii. thế lực"
+        ],
+        "answer": "i. Tốt đời đẹp đạo / ii. phát triển đất nước / iii. đối tượng"
+    },
+    {
+        "id": 184,
+        "chapter": 7,
+        "chapterTitle": "Chương 7: Vấn đề gia đình trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Chỉ ra luận điểm đúng về gia đình:",
+        "options": [
+            "Gia đình là một hiện tượng tự nhiên, không chịu sự chi phối của xã hội.",
+            "Gia đình chỉ xuất hiện trong thời kỳ tư bản chủ nghĩa.",
+            "Gia đình là tế bào, là hạt nhân, là nền tảng, là một hình thức cộng đồng xã hội đặc biệt tồn tại lâu dài trong lịch sử xã hội.",
+            "Gia đình sẽ hoàn toàn biến mất trong xã hội cộng sản chủ nghĩa."
+        ],
+        "answer": "Gia đình là tế bào, là hạt nhân, là nền tảng, là một hình thức cộng đồng xã hội đặc biệt tồn tại lâu dài trong lịch sử xã hội."
+    },
+    {
+        "id": 185,
+        "chapter": 7,
+        "chapterTitle": "Chương 7: Vấn đề gia đình trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Quan hệ nào sau đây là quan hệ cơ bản nhất trong gia đình?",
+        "options": [
+            "Quan hệ kinh tế và quan hệ giáo dục.",
+            "Quan hệ huyết thống và quan hệ tài sản.",
+            "Quan hệ hôn nhân và quan hệ huyết thống.",
+            "Quan hệ cha mẹ và quan hệ họ hàng."
+        ],
+        "answer": "Quan hệ hôn nhân và quan hệ huyết thống."
+    },
+    {
+        "id": 186,
+        "chapter": 7,
+        "chapterTitle": "Chương 7: Vấn đề gia đình trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "“Hằng ngày tái tạo ra đời sống của riêng mình, con người bắt đầu tạo ra những người khác sinh sôi nảy nở đó là: quan hệ giữa chồng và vợ, cha mẹ và con cái, đó là gia đình.” Luận điểm này là của ai?",
+        "options": [
+            "Mác – Ănghen",
+            "V.I. Lênin",
+            "Hồ Chí Minh",
+            "Phuriê"
+        ],
+        "answer": "Mác – Ănghen"
+    },
+    {
+        "id": 187,
+        "chapter": 7,
+        "chapterTitle": "Chương 7: Vấn đề gia đình trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Cơ sở để hình thành gia đình là:",
+        "options": [
+            "Quan hệ tài sản và quan hệ tình cảm.",
+            "Quan hệ tình yêu nam nữ.",
+            "Quan hệ hôn nhân, quan hệ huyết thống, quan hệ cha mẹ nuôi – con nuôi.",
+            "Quan hệ huyết thống và quan hệ cùng chung sống."
+        ],
+        "answer": "Quan hệ hôn nhân, quan hệ huyết thống, quan hệ cha mẹ nuôi – con nuôi."
+    },
+    {
+        "id": 188,
+        "chapter": 7,
+        "chapterTitle": "Chương 7: Vấn đề gia đình trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "“Nhiều hạt giống cộng lại với nhau thành xã hội, xã hội tốt thì gia đình càng tốt, gia đình tốt thì xã hội mới tốt, hạt nhân của xã hội là gia đình” là câu nói của ai?",
+        "options": [
+            "C. Mác",
+            "V.I. Lênin",
+            "Hồ Chí Minh",
+            "Phạm Văn Đồng"
+        ],
+        "answer": "Hồ Chí Minh"
+    },
+    {
+        "id": 189,
+        "chapter": 7,
+        "chapterTitle": "Chương 7: Vấn đề gia đình trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "“Nếu không giải phóng phụ nữ, thì xây dựng CNXH chỉ một nửa” là khẳng định của ai?",
+        "options": [
+            "Ph. Ănghen",
+            "Hồ Chí Minh",
+            "V.I. Lênin",
+            "C. Mác"
+        ],
+        "answer": "Hồ Chí Minh"
+    },
+    {
+        "id": 190,
+        "chapter": 7,
+        "chapterTitle": "Chương 7: Vấn đề gia đình trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Gia đình có mấy chức năng cơ bản?",
+        "options": [
+            "3 chức năng",
+            "4 chức năng",
+            "5 chức năng",
+            "6 chức năng"
+        ],
+        "answer": "4 chức năng"
+    },
+    {
+        "id": 191,
+        "chapter": 7,
+        "chapterTitle": "Chương 7: Vấn đề gia đình trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Chức năng nào là chức năng tự nhiên của gia đình?",
+        "options": [
+            "Nuôi dưỡng, giáo dục.",
+            "Kinh tế và tổ chức tiêu dùng.",
+            "Tái sản xuất ra con người.",
+            "Thỏa mãn nhu cầu tâm sinh lý."
+        ],
+        "answer": "Tái sản xuất ra con người."
+    },
+    {
+        "id": 192,
+        "chapter": 7,
+        "chapterTitle": "Chương 7: Vấn đề gia đình trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Một trong những cơ sở xây dựng xã hội gia đình trong TKQĐ lên CNXH là:",
+        "options": [
+            "Kinh tế gia đình tự cung tự cấp.",
+            "Hôn nhân tự do, tiến bộ, 1 vợ 1 chồng, vợ chồng bình đẳng.",
+            "Cha mẹ quyết định hoàn toàn hôn nhân của con cái.",
+            "Chế độ quần hôn."
+        ],
+        "answer": "Hôn nhân tự do, tiến bộ, 1 vợ 1 chồng, vợ chồng bình đẳng."
+    },
+    {
+        "id": 193,
+        "chapter": 7,
+        "chapterTitle": "Chương 7: Vấn đề gia đình trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Sự biến đổi của gia đình Việt Nam trong TKQĐ lên CNXH diễn ra trên các phương diện:",
+        "options": [
+            "Đời sống vật chất, đời sống tinh thần, phong tục tập quán.",
+            "Cơ cấu thế hệ, mức sống, văn hóa.",
+            "Quy mô, chức năng và quan hệ gia đình.",
+            "Nhận thức, thái độ và hành vi của các thành viên."
+        ],
+        "answer": "Quy mô, chức năng và quan hệ gia đình."
+    },
+    {
+        "id": 194,
+        "chapter": 7,
+        "chapterTitle": "Chương 7: Vấn đề gia đình trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Cương lĩnh xây dựng đất nước trong TKQĐ lên CNXH (Bổ sung, phát triển năm 2011) khẳng định: “Xây dựng gia đình no ấm, tiến bộ, hạnh phúc, thật sự là \\_\\_\\_\\_\\_\\_\\_\\_\\_ lành mạnh của XH”:",
+        "options": [
+            "hạt nhân",
+            "tế bào",
+            "nền tảng",
+            "cơ sở"
+        ],
+        "answer": "tế bào"
+    },
+    {
+        "id": 195,
+        "chapter": 7,
+        "chapterTitle": "Chương 7: Vấn đề gia đình trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đại hội XI của Đảng chỉ rõ: “Gia đình là \\_\\_\\_\\_\\_\\_\\_\\_\\_ quan trọng, trực tiếp giáo dục nếp sống và hình thành nhân cách”:",
+        "options": [
+            "tổ chức",
+            "cơ sở",
+            "môi trường",
+            "không gian"
+        ],
+        "answer": "môi trường"
+    },
+    {
+        "id": 196,
+        "chapter": 7,
+        "chapterTitle": "Chương 7: Vấn đề gia đình trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đại hội XII của Đảng đưa ra nhiệm vụ xây dựng và phát triển gia đình: “Thực hiện \\_\\_\\_(i)\\_\\_\\_ phát triển gia đình Việt Nam, phát huy giá trị \\_\\_\\_(ii)\\_\\_\\_ tốt đẹp, xây dựng gia đình no ấm, tiến bộ, hạnh phúc, văn minh”:",
+        "options": [
+            "i. chương trình / ii. văn hóa",
+            "i. kế hoạch / ii. đạo đức",
+            "i. chiến lược / ii. truyền thống",
+            "i. phương hướng / ii. lịch sử"
+        ],
+        "answer": "i. chiến lược / ii. truyền thống"
+    },
+    {
+        "id": 197,
+        "chapter": 7,
+        "chapterTitle": "Chương 7: Vấn đề gia đình trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Đại hội XII của Đảng xác định: “Coi trọng, chăm sóc sức khỏe \\_\\_\\_(i)\\_\\_\\_ công tác dân số - kế hoạch hóa gia đình, bảo vệ và chăm sóc bà mẹ trẻ em, xây dựng gia đình \\_\\_\\_(ii)\\_\\_\\_”:",
+        "options": [
+            "i. cộng đồng / ii. văn hóa",
+            "i. nhân dân / ii. hạnh phúc",
+            "i. toàn dân / ii. ấm no",
+            "i. xã hội / ii. phát triển"
+        ],
+        "answer": "i. nhân dân / ii. hạnh phúc"
+    },
+    {
+        "id": 198,
+        "chapter": 7,
+        "chapterTitle": "Chương 7: Vấn đề gia đình trong thời kì quá độ lên Chủ nghĩa Xã hội",
+        "question": "Có mấy phương hướng xây dựng gia đình trong TKQĐ lên CNXH?",
+        "options": [
+            "3 phương hướng",
+            "4 phương hướng",
+            "5 phương hướng",
+            "6 phương hướng"
+        ],
+        "answer": "4 phương hướng"
+    }
+]

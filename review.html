@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1e293b">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="CNXHKH Wiki">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+    <title>CNXHKH Wiki - Chủ Nghĩa Xã Hội Khoa Học</title>
+    <link rel="stylesheet" href="css/style.css?v=137">
+    <link rel="stylesheet" href="css/search.css?v=137">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body data-page-id="review" class="   clean-reading-mode light-mode">
+        <div class="wiki-layout">
+        <!-- Sidebar Overlay (for mobile) -->
+        <div class="sidebar-overlay" id="sidebar-overlay"></div>
+        
+        <!-- Sidebar -->
+        <aside class="sidebar">
+    <div class="sidebar-header">
+        <a href="index.html" style="text-decoration: none;"><h2>CNXHKH Wiki</h2></a>
+    </div>
+    <nav class="sidebar-nav">
+        <ul>
+            <li><a href="index.html" class="">Trang Chủ</a></li>
+            
+            <li style="margin-top: 2rem; margin-bottom: 0.75rem; color: var(--text-muted); font-size: 0.75rem; text-transform: uppercase; font-weight: 600; letter-spacing: 0.08em; padding-left: 1rem; opacity: 0.8;">Học Tập & Ôn Trắc Nghiệm</li>
+            <li><a href="review.html" class="active">Đọc & Ôn Tập (198+ Câu)</a></li>
+            <li><a href="mock_exam.html" class="">Thi Thử (Mock Exam)</a></li>
+        </ul>
+    </nav>
+</aside>
+
+<script>
+    // Inline script for instant sidebar scroll restoration to avoid any layout jitter
+    (function() {
+        const sidebar = document.querySelector('.sidebar');
+        if (!sidebar) return;
+        
+        // Restore
+        const savedScroll = sessionStorage.getItem('sidebar_scroll');
+        if (savedScroll !== null) {
+            sidebar.scrollTop = parseInt(savedScroll, 10);
+        }
+        
+        // Save on click
+        sidebar.addEventListener('click', function(e) {
+            if (e.target.tagName.toLowerCase() === 'a' || e.target.closest('a')) {
+                sessionStorage.setItem('sidebar_scroll', sidebar.scrollTop);
+            }
+        });
+        
+        // Save before unload
+        window.addEventListener('beforeunload', function() {
+            sessionStorage.setItem('sidebar_scroll', sidebar.scrollTop);
+        });
+    })();
+</script>
+
+        <div class="main-content-wrapper">
+            <!-- Header -->
+            <header class="main-header" style="display: flex; justify-content: space-between; align-items: center;">
+    <div style="display: flex; align-items: center; gap: 1rem;">
+        <button id="sidebar-toggle-btn" style="background: transparent; border: none; color: var(--text-color); cursor: pointer; padding: 0.5rem; display: block;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+        <h1 style="margin: 0; font-size: 1.25rem;">
+        Ôn Tập Trắc Nghiệm    </h1>
+    </div>
+
+    <div class="header-search" style="display: flex; gap: 1rem; align-items: center;">
+
+        <button id="open-search-btn" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: var(--text-muted); padding: 0.5rem 1rem; border-radius: 0.5rem; cursor: pointer; display: flex; align-items: center; gap: 0.5rem; transition: all 0.2s; font-family: 'Inter', sans-serif;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span style="font-size: 0.9rem;">Tìm kiếm...</span>
+            <kbd style="background: rgba(255,255,255,0.1); padding: 0.1rem 0.4rem; border-radius: 0.25rem; font-size: 0.75rem; font-family: monospace; margin-left: 0.5rem;">Ctrl K</kbd>
+        </button>
+    </div>
+</header>
+
+            <!-- Main Content Area -->
+            <main class="main-content ">
+                <div class="breadcrumb"><a href="index.html">Trang chủ</a> &gt; Ôn Tập Trắc Nghiệm</div><div class="content-header">
+    <h1>Ôn Tập Trắc Nghiệm CNXHKH</h1>
+    <p>Tổng hợp 198 câu hỏi và đáp án chính xác nhất.</p>
+</div>
+
+<style>
+@keyframes flash-highlight {
+    0% { background-color: var(--bg-color); border-color: var(--border-color); }
+    25% { background-color: rgba(59, 130, 246, 0.2); border-color: var(--primary-color); }
+    50% { background-color: var(--bg-color); border-color: var(--border-color); }
+    75% { background-color: rgba(59, 130, 246, 0.2); border-color: var(--primary-color); }
+    100% { background-color: var(--bg-color); border-color: var(--border-color); }
+}
+.highlight-flash {
+    animation: flash-highlight 2s ease-in-out;
+}
+/* Tận dụng khoảng trống mênh mông hai bên trên màn hình lớn */
+body[data-page-id="review"] .main-content {
+    max-width: 1400px !important;
+}
+@media (min-width: 1600px) {
+    body[data-page-id="review"] .main-content {
+        max-width: 1600px !important;
+    }
+}
+.review-layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+.toc-sidebar {
+    flex: 0 0 250px;
+    position: sticky;
+    top: 80px;
+    background: var(--bg-color);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+}
+.toc-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+.toc-item {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-color);
+    text-decoration: none;
+    display: block;
+    cursor: pointer;
+    transition: color 0.2s;
+    font-weight: 500;
+}
+.toc-item:last-child { border-bottom: none; }
+.toc-item:hover { color: var(--primary-color); }
+.chapter-header {
+    margin: 40px 0 20px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    font-size: 20px;
+    font-weight: bold;
+}
+.chapter-header:first-child { margin-top: 0; }
+.review-content {
+    flex: 1;
+    min-width: 0;
+}
+@media (max-width: 768px) {
+    .review-layout { flex-direction: column; }
+    .toc-sidebar {
+        flex: none;
+        width: 100%;
+        position: static;
+        max-height: 250px;
+        margin-bottom: 20px;
+        box-sizing: border-box;
+    }
+}
+</style>
+
+<div class="review-layout">
+    <div class="toc-sidebar">
+        <h3 style="margin-top: 0; font-size: 18px; color: var(--primary-color); margin-bottom: 15px;">📖 Mục Lục</h3>
+        <ul id="toc-list" class="toc-list">
+            <!-- TOC items will be injected here -->
+        </ul>
+    </div>
+    
+    <div class="review-content">
+        <div class="search-container" style="background: var(--bg-color); padding: 20px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); margin-bottom: 25px; position: sticky; top: 80px; z-index: 10; border: 1px solid var(--border-color);">
+            <div style="position: relative; display: flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; left: 15px;"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <input type="text" id="searchInput" placeholder="Nhập để tìm kiếm câu hỏi hoặc đáp án..." style="width: 100%; padding: 14px 15px 14px 45px; border: 2px solid var(--border-color); border-radius: 8px; background: rgba(128, 128, 128, 0.05); color: var(--text-color); font-size: 16px; box-sizing: border-box; transition: all 0.2s; outline: none; cursor: text;" onfocus="this.style.borderColor='var(--primary-color)'; this.style.background='var(--bg-color)';" onblur="this.style.borderColor='var(--border-color)'; this.style.background='rgba(128, 128, 128, 0.05)';">
+            </div>
+            <div style="font-size: 0.9rem; color: var(--text-muted); margin-top: 12px; font-style: italic; display: flex; align-items: center; gap: 5px;">
+                <span style="font-size: 1.2rem;">💡</span> Mẹo: Bấm vào dòng "Đáp án" của mỗi câu để ẩn hoặc hiện kết quả.
+            </div>
+        </div>
+
+        <div id="loading" style="text-align: center; padding: 40px; color: var(--text-muted);">
+            Đang tải dữ liệu...
+        </div>
+
+        <div id="questions-container" style="display: none; display: flex; flex-direction: column; gap: 15px;">
+            <!-- Questions will be rendered here -->
+        </div>
+    </div>
+</div>
+
+<script>
+let allQuestions = [];
+
+fetch('data/cnxhkh.json?v=138')
+    .then(response => response.json())
+    .then(data => {
+        allQuestions = data;
+        document.getElementById('loading').style.display = 'none';
+        document.getElementById('questions-container').style.display = 'flex';
+        renderQuestions(allQuestions);
+        
+        // Scroll to hash if present after render
+        if (window.location.hash) {
+            setTimeout(() => {
+                const target = document.querySelector(window.location.hash);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    target.classList.add('highlight-flash');
+                    setTimeout(() => {
+                        target.classList.remove('highlight-flash');
+                    }, 2500);
+                }
+            }, 100);
+        }
+    })
+    .catch(error => {
+        document.getElementById('loading').innerText = 'Lỗi khi tải dữ liệu.';
+        console.error('Error fetching data:', error);
+    });
+
+function capitalizeFirst(str) {
+    if (!str) return str;
+    return str.charAt(0).toUpperCase() + str.slice(1);
+}
+
+function stripPageRefs(str) {
+    if (!str) return str;
+    let cleaned = str.replace(/\(\s*tr\.[^)]+\)/gi, '');
+    cleaned = cleaned.replace(/\.\/\./g, '');
+    return cleaned.trim();
+}
+
+function renderQuestions(questions) {
+    const container = document.getElementById('questions-container');
+    const tocList = document.getElementById('toc-list');
+    container.innerHTML = '';
+    
+    // Only render TOC when showing all questions (no search active)
+    const isSearchActive = document.getElementById('searchInput').value.trim().length > 0;
+    if (!isSearchActive) {
+        tocList.innerHTML = '';
+    }
+    
+    if (questions.length === 0) {
+        container.innerHTML = '<p style="color: var(--text-muted); text-align: center;">Không tìm thấy câu hỏi nào phù hợp.</p>';
+        container.style.display = 'block';
+        return;
+    }
+
+    let currentChapterRendered = null;
+
+    questions.forEach((q, index) => {
+        // Render Chapter Header if we hit a new chapter
+        if (q.chapter && q.chapter !== currentChapterRendered) {
+            currentChapterRendered = q.chapter;
+            const chapterTitleText = q.chapterTitle || `Chương ${q.chapter}`;
+            
+            // Add chapter header to content
+            const chapterHeader = document.createElement('h2');
+            chapterHeader.className = 'chapter-header';
+            chapterHeader.id = `chapter-${q.chapter}`;
+            chapterHeader.innerText = chapterTitleText;
+            container.appendChild(chapterHeader);
+            
+            // Add chapter to TOC only if not searching
+            if (!isSearchActive) {
+                const tocItem = document.createElement('li');
+                const tocLink = document.createElement('a');
+                tocLink.className = 'toc-item';
+                tocLink.innerText = `Chương ${q.chapter}`;
+                tocLink.title = chapterTitleText;
+                tocLink.onclick = function() {
+                    const target = document.getElementById(`chapter-${q.chapter}`);
+                    if (target) {
+                        const yOffset = -80; // offset for fixed navbar
+                        const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+                        window.scrollTo({top: y, behavior: 'smooth'});
+                    }
+                };
+                tocItem.appendChild(tocLink);
+                tocList.appendChild(tocItem);
+            }
+        }
+
+        const card = document.createElement('div');
+        card.className = 'qa-card';
+        card.id = `qa-${q.id}`;
+        card.style.background = 'var(--bg-color)';
+        card.style.padding = '20px';
+        card.style.borderRadius = '8px';
+        card.style.border = 'none';
+        card.style.boxShadow = '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)';
+        card.style.marginBottom = '25px';
+        
+        const qTitle = document.createElement('h3');
+        qTitle.style.marginTop = '0';
+        qTitle.style.marginBottom = '15px';
+        qTitle.style.fontSize = '16px';
+        qTitle.style.lineHeight = '1.5';
+        const displayQ = stripPageRefs(q.question);
+        qTitle.innerHTML = `<span style="color: var(--primary-color);">Câu ${q.id || index + 1}:</span> ${displayQ}`;
+        card.appendChild(qTitle);
+        
+        const answerBox = document.createElement('div');
+        answerBox.style.background = 'rgba(16, 185, 129, 0.1)';
+        answerBox.style.borderLeft = '4px solid #10b981';
+        answerBox.style.padding = '12px 15px';
+        answerBox.style.borderRadius = '0 4px 4px 0';
+        answerBox.style.color = 'var(--text-color)';
+        answerBox.style.cursor = 'pointer';
+        answerBox.style.transition = 'all 0.2s ease';
+        
+        let displayAns = stripPageRefs(q.answer);
+        displayAns = capitalizeFirst(displayAns);
+        answerBox.innerHTML = `<strong>Đáp án:</strong> <span class="ans-text">${displayAns}</span>`;
+        
+        answerBox.addEventListener('click', function() {
+            if (this.style.color === 'transparent') {
+                this.style.color = 'var(--text-color)';
+                this.style.textShadow = 'none';
+                this.style.userSelect = 'auto';
+            } else {
+                this.style.color = 'transparent';
+                this.style.textShadow = '0 0 10px rgba(16, 185, 129, 0.8)';
+                this.style.userSelect = 'none';
+            }
+        });
+        
+        card.appendChild(answerBox);
+        container.appendChild(card);
+    });
+    container.style.display = 'flex';
+}
+
+document.getElementById('searchInput').addEventListener('input', function(e) {
+    const keyword = removeVietnameseTones(e.target.value.toLowerCase());
+    const filtered = allQuestions.filter(q => 
+        removeVietnameseTones(q.question.toLowerCase()).includes(keyword) || 
+        removeVietnameseTones(q.answer.toLowerCase()).includes(keyword)
+    );
+    renderQuestions(filtered);
+});
+
+function removeVietnameseTones(str) {
+    str = str.replace(/à|á|ạ|ả|ã|â|ầ|ấ|ậ|ẩ|ẫ|ă|ằ|ắ|ặ|ẳ|ẵ/g,"a"); 
+    str = str.replace(/è|é|ẹ|ẻ|ẽ|ê|ề|ế|ệ|ể|ễ/g,"e"); 
+    str = str.replace(/ì|í|ị|ỉ|ĩ/g,"i"); 
+    str = str.replace(/ò|ó|ọ|ỏ|õ|ô|ồ|ố|ộ|ổ|ỗ|ơ|ờ|ớ|ợ|ở|ỡ/g,"o"); 
+    str = str.replace(/ù|ú|ụ|ủ|ũ|ư|ừ|ứ|ự|ử|ữ/g,"u"); 
+    str = str.replace(/ỳ|ý|ỵ|ỷ|ỹ/g,"y"); 
+    str = str.replace(/đ/g,"d");
+    // Some system encode vietnamese combining accent as individual utf-8 characters
+    str = str.replace(/\u0300|\u0301|\u0303|\u0309|\u0323/g, ""); // ̀ ́ ̃ ̉ ̣  huyền, sắc, ngã, hỏi, nặng
+    str = str.replace(/\u02C6|\u0306|\u031B/g, ""); // ˆ ̆ ̛  Â, Ê, Ă, Ơ, Ư
+    return str;
+}
+</script>
+            </main>
+            
+            <!-- TOC Container -->
+            
+            <!-- Footer -->
+            <footer class="main-footer">
+    <p>&copy; 2026 <strong>LiRiYing</strong>. All rights reserved.</p>
+</footer>
+        </div>
+    </div>
+    
+    <!-- Search Modal -->
+    <div id="search-modal" class="search-modal hidden">
+    <div class="search-modal-backdrop" id="search-backdrop"></div>
+    <div class="search-modal-content">
+        <div class="search-input-wrapper">
+            <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input type="text" id="search-input" placeholder="Tìm kiếm câu hỏi CNXHKH..." autocomplete="off">
+            <button id="close-search-btn" class="close-btn">
+                <kbd>ESC</kbd>
+            </button>
+        </div>
+        <div id="search-results" class="search-results">
+            <div class="search-empty">Nhập từ khóa để bắt đầu tìm kiếm...</div>
+        </div>
+    </div>
+</div>
+    
+    <!-- Load Custom Logic -->
+    <script src="js/search.js?v=137" charset="UTF-8" defer></script>
+    <script src="js/mobile.js?v=137" charset="UTF-8" defer></script>
+    <script src="js/interactive.js?v=137" charset="UTF-8" defer></script>
+    <script src="js/toc.js?v=137" charset="UTF-8" defer></script>
+    
+
+
+    <!-- PWA Service Worker -->
+    <script>
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+            navigator.serviceWorker.register('sw.js').catch(() => {});
+        });
+    }
+    </script>
+</body>
+</html>
+
+
+

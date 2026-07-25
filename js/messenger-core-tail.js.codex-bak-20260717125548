@@ -1,0 +1,86 @@
+
+        const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent?key=' + geminiKey, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                systemInstruction: {
+                    role: 'system',
+                    parts: [{ text: fullSystemPrompt }]
+                },
+                contents: geminiContents
+            })
+        });
+        
+        const data = await res.json();
+        if(!res.ok) throw new Error(data.error?.message || 'Loi ket noi Gemini');
+        return data.candidates[0].content.parts[0].text;
+    }
+
+    // --- Events Binding ---
+    sendBtn.onclick = sendMessage;
+    inputEl.onkeypress = (e) => { if(e.key === 'Enter') sendMessage(); };
+    newChatBtn.onclick = createNewSession;
+    
+    settingsBtn.onclick = () => {
+        groqKeyInput.value = groqKey;
+        const geminiEl = document.getElementById('ms-gemini-key');
+        if (geminiEl) geminiEl.value = geminiKey;
+        settingsModal.style.display = 'flex';
+    };
+    closeSettingsBtn.onclick = () => settingsModal.style.display = 'none';
+    saveSettingsBtn.onclick = () => {
+        groqKey = groqKeyInput.value.trim();
+        localStorage.setItem('groq_api_key', groqKey);
+        const geminiEl = document.getElementById('ms-gemini-key');
+        if (geminiEl) {
+            geminiKey = geminiEl.value.trim();
+            localStorage.setItem('gemini_api_key', geminiKey);
+        }
+        settingsModal.style.display = 'none';
+        if (groqKey) fetchGroqModels();
+    };
+    
+    // Mobile interactions
+    sidebarToggle.onclick = () => sidebar.classList.add('active');
+    sidebarClose.onclick = () => sidebar.classList.remove('active');
+
+    // --- AI Profile ---
+    const profileBtn = document.getElementById('chat-profile-btn');
+    const profileModal = document.getElementById('ai-profile-modal');
+    const profileNotesEl = document.getElementById('ai-profile-notes');
+    const profileSaveBtn = document.getElementById('ai-profile-save-btn');
+    const profileCloseBtn = document.getElementById('ai-profile-close-btn');
+    const profileClearBtn = document.getElementById('ai-profile-clear-btn');
+
+    if (profileNotesEl) profileNotesEl.value = localStorage.getItem('ai_profile_notes') || '';
+    if (profileBtn) profileBtn.onclick = () => { profileModal.style.display = 'flex'; };
+    if (profileCloseBtn) profileCloseBtn.onclick = () => { profileModal.style.display = 'none'; };
+    if (profileClearBtn) profileClearBtn.onclick = () => { profileNotesEl.value = ''; };
+    if (profileSaveBtn) profileSaveBtn.onclick = () => {
+        localStorage.setItem('ai_profile_notes', profileNotesEl.value);
+        profileModal.style.display = 'none';
+    };
+
+    // --- Help Modal ---
+    const helpBtn = document.getElementById('chat-help-btn');
+    const helpModal = document.getElementById('ai-help-modal');
+    const helpCloseBtn = document.getElementById('ai-help-close-btn');
+
+    if (helpBtn) helpBtn.onclick = () => { helpModal.style.display = 'flex'; };
+    if (helpCloseBtn) helpCloseBtn.onclick = () => { helpModal.style.display = 'none'; };
+});
+
+// Ham Copy Code (Global scope)
+window.copyToClipboard = function(btn) {
+    const codeBlock = btn.closest('.code-box').querySelector('code');
+    const text = codeBlock.innerText;
+    navigator.clipboard.writeText(text).then(() => {
+        const originalHTML = btn.innerHTML;
+        btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Copied!';
+        btn.style.color = '#10b981';
+        setTimeout(() => {
+            btn.innerHTML = originalHTML;
+            btn.style.color = '';
+        }, 2000);
+    });
+};
